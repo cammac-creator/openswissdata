@@ -1,17 +1,17 @@
 {
-  "generated_on": "2026-11-23",
+  "generated_on": "2026-11-30",
   "source": "https://ckan.opendata.swiss/api/3/action/package_search",
   "run": {
-    "pages_read": 55,
+    "pages_read": 54,
     "page_size": 100,
     "max_pages": 55,
-    "start_page": 32,
+    "start_page": 87,
     "total_pages": 163,
-    "datasets_read": 5500,
-    "datasets_total_catalog": 16226,
+    "datasets_read": 5400,
+    "datasets_total_catalog": 16257,
     "coverage_ratio": 1,
-    "partial": false,
-    "stopped_reason": "ok"
+    "partial": true,
+    "stopped_reason": "page_failed"
   },
   "totals": {
     "candidates": 14922,
@@ -21,8 +21,8 @@
       "colonne_personne_probable": 6,
       "licence_absente": 52,
       "licence_cc_by_sa": 504,
-      "licence_non_ouverte": 373,
-      "personnes_detectees": 972
+      "licence_non_ouverte": 372,
+      "personnes_detectees": 973
     }
   },
   "candidates": [
@@ -1488,6 +1488,33 @@
       "status_note": null,
       "csv_inspected": true,
       "hors_specialite": "clé communale seule"
+    },
+    {
+      "id": "2eac52cf-5ab3-48c7-8c5d-bc5276ce4c82",
+      "title": "Defibrillatoren",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/2eac52cf-5ab3-48c7-8c5d-bc5276ce4c82",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": null,
+      "join_keys": [
+        "canton",
+        "npa"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
     },
     {
       "id": "53f20986-ac4d-4b63-9e57-6f263def6307",
@@ -3327,6 +3354,58 @@
       "hors_specialite": null
     },
     {
+      "id": "121eb563-40b8-4a25-8d80-138420aa416d",
+      "title": "Kantonsgrenze",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/121eb563-40b8-4a25-8d80-138420aa416d",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+      "modified": null,
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "1bb701f7-75ee-4e35-901c-6c8dd76a73d7",
+      "title": "Landesgrenze",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/1bb701f7-75ee-4e35-901c-6c8dd76a73d7",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+      "modified": null,
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
       "id": "28ca06e1-b6c7-4d6d-b42e-ca34cfccb03a",
       "title": "Servitutpunkt: laufende Änderung",
       "publisher": "Canton de Bâle-Ville",
@@ -3379,6 +3458,58 @@
       "hors_specialite": null
     },
     {
+      "id": "3bf52371-3ad2-491e-b0ec-e91b04088c7c",
+      "title": "Liegenschaft: laufende Änderung",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/3bf52371-3ad2-491e-b0ec-e91b04088c7c",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+      "modified": null,
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "40a12791-a624-4ce1-8e50-ba66c92859f4",
+      "title": "Liegenschaftsgrenzpunkt",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/40a12791-a624-4ce1-8e50-ba66c92859f4",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+      "modified": null,
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
       "id": "45adb5ff-91e8-4efd-8989-8021d14890fc",
       "title": "Verkehrszähldaten motorisierter Individualverkehr",
       "publisher": "Canton de Thurgovie",
@@ -3401,7 +3532,7 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-10-10T11:01:33.228000+00:00",
+      "modified": "2026-11-29T12:01:19.385000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -3495,6 +3626,32 @@
       "hors_specialite": null
     },
     {
+      "id": "5bf0b312-a365-41f5-b12a-6b624cb3db59",
+      "title": "Selbstrecht: laufende Änderung",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/5bf0b312-a365-41f5-b12a-6b624cb3db59",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+      "modified": null,
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
       "id": "66e08522-428c-41ea-a9bf-282b975275c2",
       "title": "Kantonales Gebäude- und Wohnungsregister (kGWR): Wohnungen",
       "publisher": "Canton de Bâle-Campagne",
@@ -3546,11 +3703,11 @@
       "hors_specialite": null
     },
     {
-      "id": "776806b8-28cf-4ff0-bd1f-398fef1e4282",
-      "title": "Servitut Flächenelement: laufende Änderung",
+      "id": "7c38ed48-7b69-41b4-83a2-c4895b27f0f5",
+      "title": "Parzellen und andere rechtliche Abgrenzungen Text/Symbol",
       "publisher": "Canton de Bâle-Ville",
       "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/776806b8-28cf-4ff0-bd1f-398fef1e4282",
+      "url": "https://opendata.swiss/dataset/7c38ed48-7b69-41b4-83a2-c4895b27f0f5",
       "licence": "terms_by",
       "formats": [
         "CSV",
@@ -3695,6 +3852,32 @@
       "hors_specialite": null
     },
     {
+      "id": "9e93073e-2f50-44c2-a951-f2747c271a22",
+      "title": "Liegenschaft",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/9e93073e-2f50-44c2-a951-f2747c271a22",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+      "modified": null,
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
       "id": "a3396b0c-45bc-4e31-a05f-f93f6d7e0fd6",
       "title": "Geteilte Mikromobilität nach Bezirk und Tag",
       "publisher": "Canton de Bâle-Ville",
@@ -3746,7 +3929,7 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-10-10T11:01:19.988000+00:00",
+      "modified": "2026-11-29T12:01:14.889000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -5642,6 +5825,58 @@
       "hors_specialite": null
     },
     {
+      "id": "34d6804b-b11d-4b4d-ac66-d14baddf5f29",
+      "title": "Grundwasserschutzzone",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/34d6804b-b11d-4b4d-ac66-d14baddf5f29",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": null,
+      "join_keys": [
+        "canton"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "4cd627fc-b37f-4dd4-bffd-d7389c02058e",
+      "title": "Gewässerschutzbereich",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/4cd627fc-b37f-4dd4-bffd-d7389c02058e",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": null,
+      "join_keys": [
+        "canton"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
       "id": "5bc1ce28-7326-4dce-b58d-49cbb066adf2",
       "title": "Abstimmungen Details",
       "publisher": "Canton de Bâle-Ville",
@@ -5829,6 +6064,32 @@
       "hors_specialite": null
     },
     {
+      "id": "952ae94c-63be-441d-a010-0babe86522cf",
+      "title": "Spezielle Bauvorschriften und Bebauungspläne im Kanton Basel-Stadt",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/952ae94c-63be-441d-a010-0babe86522cf",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": null,
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
       "id": "b1b7b691-a1e5-4004-8372-6e30d6062539",
       "title": "Résultats de la votation populaire du 10 juin 2018 à Genève",
       "publisher": "Administration cantonale Genève",
@@ -5842,6 +6103,32 @@
       "modified": null,
       "join_keys": [
         "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "c3a9f781-591e-4262-8732-e5ba4c25bdb2",
+      "title": "Sanitäre Anlagen",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/c3a9f781-591e-4262-8732-e5ba4c25bdb2",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": null,
+      "join_keys": [
+        "npa"
       ],
       "a_verifier_ofs": false,
       "a_verifier_personnes": "a_verifier",
@@ -5955,6 +6242,32 @@
       "status_note": null,
       "csv_inspected": true,
       "hors_specialite": "clé communale seule"
+    },
+    {
+      "id": "90dc53f9-ed0b-4491-9811-6af422e512b6",
+      "title": "Gewässerschutzkarten",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/90dc53f9-ed0b-4491-9811-6af422e512b6",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/UNKNOWN",
+      "modified": null,
+      "join_keys": [
+        "canton"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
     },
     {
       "id": "00d6b0ed-4139-42e5-893f-1e54259c73d4",
@@ -7855,272 +8168,6 @@
       ],
       "frequency": null,
       "modified": "2026-03-27T13:45:12.105742+01:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "5d990373-6602-49de-bdc9-528d24b9e1cf",
-      "title": "Fiskalerträge pro Einwohnergemeinde",
-      "publisher": "Canton de Zoug",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/5d990373-6602-49de-bdc9-528d24b9e1cf",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON"
-      ],
-      "frequency": null,
-      "modified": "2026-03-18T00:00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "5dc503a5-7c3b-4add-a45c-8c8484343985",
-      "title": "Anteil EFH am Wohnungsbestand [%]",
-      "publisher": "Amt für Statistik und Daten Kanton Zürich",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/5dc503a5-7c3b-4add-a45c-8c8484343985",
-      "licence": "terms_by",
-      "formats": [
-        "CSV"
-      ],
-      "frequency": null,
-      "modified": "2026-03-27T13:51:05.168213+01:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "5dce1758-1378-4c84-870a-dd1f69f7e96a",
-      "title": "Lernende der Mittelschulen im Kanton Zürich ab 2000",
-      "publisher": "Bildungsstatistik Kanton Zürich",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/5dce1758-1378-4c84-870a-dd1f69f7e96a",
-      "licence": "terms_by",
-      "formats": [
-        "CSV"
-      ],
-      "frequency": null,
-      "modified": "2025-10-03T00:00:00+02:00",
-      "join_keys": [
-        "canton"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "5ee8ac34-750f-49eb-9a02-0fc56974415b",
-      "title": "Geburtenrate (5-J.-mittel) [pro 1000 Einw.]",
-      "publisher": "Amt für Statistik und Daten Kanton Zürich",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/5ee8ac34-750f-49eb-9a02-0fc56974415b",
-      "licence": "terms_by",
-      "formats": [
-        "CSV"
-      ],
-      "frequency": null,
-      "modified": "2026-03-27T13:47:38.721363+01:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "5eecc739-3d2c-4d8f-949a-30059ba475d9",
-      "title": "Bevölkerung: Anteil 0-14-Jährige [%]",
-      "publisher": "Amt für Statistik und Daten Kanton Zürich",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/5eecc739-3d2c-4d8f-949a-30059ba475d9",
-      "licence": "terms_by",
-      "formats": [
-        "CSV"
-      ],
-      "frequency": null,
-      "modified": "2026-03-28T01:32:48.912230+01:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "5fc2f6e6-9bce-4bfb-919b-d77f2c212061",
-      "title": "Schafe [Anz.]",
-      "publisher": "Amt für Statistik und Daten Kanton Zürich",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/5fc2f6e6-9bce-4bfb-919b-d77f2c212061",
-      "licence": "terms_by",
-      "formats": [
-        "CSV"
-      ],
-      "frequency": null,
-      "modified": "2026-03-27T13:54:00.418378+01:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "6190be55-a9f5-4cd8-9a46-aba15bad1a0b",
-      "title": "Geb.Vol. Dienstleistungen: Zunahme [%]",
-      "publisher": "Amt für Statistik und Daten Kanton Zürich",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/6190be55-a9f5-4cd8-9a46-aba15bad1a0b",
-      "licence": "terms_by",
-      "formats": [
-        "CSV"
-      ],
-      "frequency": null,
-      "modified": "2026-03-27T13:51:47.005476+01:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "668a6b5b-d927-43e4-b76c-dd282f6ad1a2",
-      "title": "Wohnungsbestand [Whg.]",
-      "publisher": "Amt für Statistik und Daten Kanton Zürich",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/668a6b5b-d927-43e4-b76c-dd282f6ad1a2",
-      "licence": "terms_by",
-      "formats": [
-        "CSV"
-      ],
-      "frequency": null,
-      "modified": "2026-03-27T13:50:45.854502+01:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "671a61e1-6480-481f-a954-b2890415db9c",
-      "title": "Landwirtschaftsbetriebe [Anz.]",
-      "publisher": "Amt für Statistik und Daten Kanton Zürich",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/671a61e1-6480-481f-a954-b2890415db9c",
-      "licence": "terms_by",
-      "formats": [
-        "CSV"
-      ],
-      "frequency": null,
-      "modified": "2026-03-27T13:54:02.490759+01:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "67744344-9598-468c-b210-e680c62402a8",
-      "title": "Bevölkerung [Pers.]",
-      "publisher": "Amt für Statistik und Daten Kanton Zürich",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/67744344-9598-468c-b210-e680c62402a8",
-      "licence": "terms_by",
-      "formats": [
-        "CSV"
-      ],
-      "frequency": null,
-      "modified": "2026-03-27T13:54:55.513669+01:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "6853a8ce-46f6-499e-8a9d-11abc3bdd3b4",
-      "title": "Anteil der bewaldeten Fläche am Gemeindegebiet",
-      "publisher": "Canton de Zoug",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/6853a8ce-46f6-499e-8a9d-11abc3bdd3b4",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON"
-      ],
-      "frequency": null,
-      "modified": "2024-12-02T00:00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "68ef42d2-22ba-4711-a625-cbd3e9d08f15",
-      "title": "Steuerertrag Grundsteuern [Mio.Fr.]",
-      "publisher": "Amt für Statistik und Daten Kanton Zürich",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/68ef42d2-22ba-4711-a625-cbd3e9d08f15",
-      "licence": "terms_by",
-      "formats": [
-        "CSV"
-      ],
-      "frequency": null,
-      "modified": "2026-03-27T14:42:09.448953+01:00",
       "join_keys": [
         "commune"
       ],
