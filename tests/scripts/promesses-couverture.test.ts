@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, it, expect } from "vitest";
 import { couvertureTenue } from "../../scripts/promesses/couverture.mjs";
 
@@ -52,5 +53,61 @@ describe("couvertureTenue : historique FINMA à fenêtre glissante", () => {
     expect(couvertureTenue(SERVI, undefined).ok).toBe(false);
     expect(couvertureTenue(SERVI, { tolerance_jours: 3, fenetre_min_jours: 85 }).ok).toBe(false);   // trous connus absents
     expect(couvertureTenue(SERVI, { ...REGLE, trous_connus: [{ from: "pas une date", to: "2026.09.25" }] }).ok).toBe(false);
+  });
+});
+
+// Décision de Claude-Alain du 04.12.2026 (F7 accordé, option « Excuser ces quatre jours, par leur date ») :
+// quatre jours isolés sans version sont connus et nommés ; la marge de trois reste pour tout nouveau jour manqué.
+// 12.10 et 23.10 : la source a mal répondu ; 18.11 : échec d'installation avant la collecte ; 02.12 : aucun
+// passage lancé ce jour-là. Valeurs servies le 04.12.2026 : du 2026-08-24 au 2026-12-04, 68 versions.
+describe("couvertureTenue : jours isolés manqués connus (décision du 04.12.2026)", () => {
+  const JOURS = ["2026.10.12", "2026.10.23", "2026.11.18", "2026.12.02"];
+  const REGLE_JOURS = { ...REGLE, jours_manques_connus: JOURS };
+  const SERVI_0412 = { available_from: "2026-08-24", available_until: "2026-12-04", snapshots: 68, gaps: SERVI.gaps };
+
+  it("sans les jours nommés, les valeurs du 04.12.2026 sont rouges (l'alerte de nuit des 3 et 4.12)", () => {
+    const r = couvertureTenue(SERVI_0412, REGLE);
+    expect(r.ok).toBe(false);
+    expect(r.detail).toContain("68 versions pour 69 attendues");
+  });
+
+  it("avec les quatre jours nommés, les valeurs du 04.12.2026 tiennent", () => {
+    expect(couvertureTenue(SERVI_0412, REGLE_JOURS)).toEqual({ ok: true, detail: "68 versions pour 65 attendues" });
+  });
+
+  it("garde la marge de trois pour les nouveaux jours manqués : rouge au quatrième", () => {
+    expect(couvertureTenue({ ...SERVI_0412, snapshots: 65 }, REGLE_JOURS).ok).toBe(true);
+    const r = couvertureTenue({ ...SERVI_0412, snapshots: 64 }, REGLE_JOURS);
+    expect(r.ok).toBe(false);
+    expect(r.detail).toContain("64 versions pour 65 attendues");
+    expect(r.detail).toContain("4 jours isolés connus");
+  });
+
+  it("n'excuse un jour nommé que tant qu'il est dans la fenêtre servie", () => {
+    // 11.01.2027 : la fenêtre part du 13.10 ; le 12.10 en est sorti, trois jours nommés restent (91 jours couverts).
+    const fenetre = { available_from: "2026-10-13", available_until: "2027-01-11", gaps: [] };
+    expect(couvertureTenue({ ...fenetre, snapshots: 85 }, REGLE_JOURS)).toEqual({ ok: true, detail: "85 versions pour 85 attendues" });
+    expect(couvertureTenue({ ...fenetre, snapshots: 84 }, REGLE_JOURS).ok).toBe(false);
+    // Un jour nommé qui serait le premier ou le dernier jour de la fenêtre porte une version : il n'est pas retiré.
+    expect(couvertureTenue({ available_from: "2026-10-12", available_until: "2027-01-10", gaps: [], snapshots: 85 }, REGLE_JOURS).detail).toBe("85 versions pour 85 attendues");
+  });
+
+  it("ne retire pas deux fois un jour nommé qui tombe dans un trou connu", () => {
+    const r = couvertureTenue(SERVI_0412, { ...REGLE, jours_manques_connus: [...JOURS, "2026.09.01"] });
+    expect(r).toEqual({ ok: true, detail: "68 versions pour 65 attendues" });
+  });
+
+  it("refuse une liste de jours mal écrite", () => {
+    const invalide = { ok: false, detail: "règle de couverture invalide" };
+    expect(couvertureTenue(SERVI_0412, { ...REGLE, jours_manques_connus: "2026.12.02" })).toEqual(invalide);
+    expect(couvertureTenue(SERVI_0412, { ...REGLE, jours_manques_connus: ["pas une date"] })).toEqual(invalide);
+    expect(couvertureTenue(SERVI_0412, { ...REGLE, jours_manques_connus: [20261202] })).toEqual(invalide);
+    expect(couvertureTenue(SERVI_0412, { ...REGLE, jours_manques_connus: ["2026.12.02", "2026-12-02"] })).toEqual(invalide);   // doublon
+  });
+
+  it("la règle en service nomme ces quatre jours et aucun autre, marge inchangée", () => {
+    const spec = JSON.parse(readFileSync(new URL("../../scripts/promesses/promesses.json", import.meta.url), "utf8"));
+    const regle = spec.promesses.find((p: { id: string }) => p.id === "finma-historique").valeur;
+    expect(regle).toEqual({ tolerance_jours: 3, fenetre_min_jours: 85, trous_connus: REGLE.trous_connus, jours_manques_connus: JOURS });
   });
 });
