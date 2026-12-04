@@ -1,7 +1,11 @@
 name: Collecte FINMA quotidienne et contrôle de fraîcheur
 on:
   schedule:
-    - cron: "17 4 * * *"
+    # Trois créneaux par jour (04.12.2026) : GitHub a lancé le créneau unique avec 18 puis 23 heures de retard,
+    # aucun passage n'a démarré le 02.12 et ce jour n'a pas de version. Le premier passage du jour publie ; les
+    # suivants s'arrêtent à l'étape « déjà publiée » ci-dessous, ou reprennent une collecte qui a échoué.
+    # Ne pas revenir à un seul créneau (tests/lib/refresh-finma-creneaux.test.ts).
+    - cron: "17 4,10,16 * * *"
   workflow_dispatch:
 permissions:
   contents: write
