@@ -10,6 +10,13 @@ Le contrôle npm porte sur les graphes verrouillés de l’application, du site,
 - Un seul moteur Transformers.js 3.8.1 pour recherche et traduction. L’ancien Xenova 2 et son ancien protobufjs sont retirés. Les requêtes sont traitées localement. Les index existants restent distincts des collectes de fichiers. Les caches de reprise exigent la révision du modèle et le moteur de calcul courants ; les anciens caches sont recalculés.
 - Deux contraintes transitives explicites : sharp 0.35.5 depuis le 21.10.2026 (0.35.4 auparavant ; correctifs des décodeurs d’images) et esbuild 0.28.2 (serveur de développement). Pas d’entrée image dans nos parcours IA ; build, traduction et recherche doivent être revalidés lors de leur évolution. Retirer ces contraintes lorsque les paquets parents adoptent des versions corrigées compatibles.
 
+## Mise à jour du 04.12.2026
+
+Contrôle de la PR #151 rouge sur `sdks/mcp-server` (`npm audit --audit-level=low`) : un avis critique paru depuis le dernier passage vert du 26.11, levé, zéro restant sur ce graphe.
+- `sdks/mcp-server` : `cross-spawn` 7.0.6 → 7.1.2 dans le lockfile seulement, par `npm audit fix` (GHSA-ghv9-86vm-4v8m, injection de commande sous Windows au lancement d'un fichier batch ; GHSA-m6qr-m48x-3xhh, injection d'argument sous Windows), sous `@modelcontextprotocol/sdk` (plage `^7.0.5`). Aucune dépendance nouvelle, aucune déclaration changée, aucune nouvelle version du paquet publiée.
+- Les trois autres graphes (application, site, `sdks/sdk-ts`) ne contiennent pas `cross-spawn`.
+- Preuves : sous Node 22.23.4, paquet MCP : `npm ci`, typage, 12 tests, construction verts et `npm audit --audit-level=low` à 0 avis.
+
 ## Mise à jour du 19.11.2026
 
 Contrôle hebdomadaire rouge depuis le 02.11 (application et site). Dix avis levés, zéro restant sur les quatre graphes :
