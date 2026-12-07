@@ -10,6 +10,13 @@ Le contrôle npm porte sur les graphes verrouillés de l’application, du site,
 - Un seul moteur Transformers.js 3.8.1 pour recherche et traduction. L’ancien Xenova 2 et son ancien protobufjs sont retirés. Les requêtes sont traitées localement. Les index existants restent distincts des collectes de fichiers. Les caches de reprise exigent la révision du modèle et le moteur de calcul courants ; les anciens caches sont recalculés.
 - Deux contraintes transitives explicites : sharp 0.35.5 depuis le 21.10.2026 (0.35.4 auparavant ; correctifs des décodeurs d’images) et esbuild 0.28.2 (serveur de développement). Pas d’entrée image dans nos parcours IA ; build, traduction et recherche doivent être revalidés lors de leur évolution. Retirer ces contraintes lorsque les paquets parents adoptent des versions corrigées compatibles.
 
+## Mise à jour du 07.12.2026
+
+Contrôle hebdomadaire rouge le 07.12 sur l'application seulement (passage 47906837699) ; site, `sdks/sdk-ts` et `sdks/mcp-server` verts. Deux avis levés, zéro restant :
+- `tar` 7.5.22 → 8.1.5 par `overrides` (`^8.0.2`) : une vingtaine d'avis hauts sur toutes les versions 7 (contournement du confinement des liens symboliques, extraction synchrone bloquée, dont GHSA-25mm-r35j-6hgm et GHSA-7c32-79xj-j3jp). Seul `onnxruntime-node` 1.21.0 (sous Transformers.js) le tire, et seulement dans son script d'installation (`require('tar')`, `tar.t`) pour les binaires CUDA, que `.npmrc` saute (`onnxruntime-node-install-cuda=skip`). tar 8 garde l'entrée CommonJS et les fonctions `t` et `x`. Retirer cette contrainte quand Transformers.js passera à un `onnxruntime-node` qui ne dépend plus de tar 7 (la 4.x tire déjà la 1.30).
+- `minimatch` 11.0.9 → 11.0.11 dans le lockfile seulement (GHSA-3924-r96c-gp9w, avis bas ; sous `glob` 14 contraint le 19.11).
+- Preuves : sous Node 22.23.4 et npm 10.9.9, `npm ci` racine et `web/` (installation d'onnxruntime-node passée), typage 0, suite complète 265 fichiers (4 153 tests), `npm audit --audit-level=low` à 0 avis.
+
 ## Mise à jour du 04.12.2026
 
 Contrôle de la PR #151 rouge sur `sdks/mcp-server` (`npm audit --audit-level=low`) : un avis critique paru depuis le dernier passage vert du 26.11, levé, zéro restant sur ce graphe.
