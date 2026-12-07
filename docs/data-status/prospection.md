@@ -1,25 +1,25 @@
 # Prospection de nouvelles sources publiques (opendata.swiss)
 
-Généré le 2026-11-30 · tâche osd.prospection. Catalogue interrogé par l'API CKAN officielle d'opendata.swiss (`package_search`), jamais de données servies modifiées par ce rapport.
+Généré le 2026-12-07 · tâche osd.prospection. Catalogue interrogé par l'API CKAN officielle d'opendata.swiss (`package_search`), jamais de données servies modifiées par ce rapport.
 
-- Ce passage : 54 / 55 pages lues (à partir de la page 87 sur 163 au total), 5400 jeux lus (100 jeux par page).
-- Couverture cumulée : 100.0 % du catalogue (16257 jeux)
-- Candidats cumulés (licence ouverte, aucun marqueur de personnes détecté dans le texte, aucune colonne de personne dans les en-têtes LUS — un en-tête jamais lu n'est jamais affirmé propre) : 14922 — 300 passent le filtre public (éditeur fédéral ou cantonal, au moins une clé de jointure, et au moins un en-tête CSV inspecté avec succès — décision de l'intégrateur du 07.10.2026) et sont conservés en détail dans `prospection.json` (plafond 300), 30 de chaque groupe (non-OFS, OFS) montrés dans les tableaux plus bas.
-- Hors spécialité parmi les 300 candidats gardés : 76 (statistique d'un éditeur cantonal ou communal ventilée par commune ou par numéro postal, sans autre clé de jointure ni mot d'une liste officielle, de la douane ou du commerce extérieur dans le titre). Ces jeux restent dans `prospection.json`, avec leur motif (`hors_specialite`), mais ne sont plus proposés à l'examen ; la colonne « Statut » reprend ce motif quand un tel jeu figure dans un tableau ci-dessous.
-- Jeux écartés (cumulé) : 2247
+- Ce passage : 55 / 55 pages lues (à partir de la page 142 sur 163 au total), 5491 jeux lus (100 jeux par page).
+- Couverture cumulée : 100.0 % du catalogue (16291 jeux)
+- Candidats cumulés (licence ouverte, aucun marqueur de personnes détecté dans le texte, aucune colonne de personne dans les en-têtes LUS — un en-tête jamais lu n'est jamais affirmé propre) : 15254 — 300 passent le filtre public (éditeur fédéral ou cantonal, au moins une clé de jointure, et au moins un en-tête CSV inspecté avec succès — décision de l'intégrateur du 07.10.2026) et sont conservés en détail dans `prospection.json` (plafond 300), 30 de chaque groupe (non-OFS, OFS) montrés dans les tableaux plus bas.
+- Hors spécialité parmi les 300 candidats gardés : 75 (statistique d'un éditeur cantonal ou communal ventilée par commune ou par numéro postal, sans autre clé de jointure ni mot d'une liste officielle, de la douane ou du commerce extérieur dans le titre). Ces jeux restent dans `prospection.json`, avec leur motif (`hors_specialite`), mais ne sont plus proposés à l'examen ; la colonne « Statut » reprend ce motif quand un tel jeu figure dans un tableau ci-dessous.
+- Jeux écartés (cumulé) : 2271
 - Jeux déjà au registre des sources (cumulé) : 10
-- ⚠️ **Passage PARTIEL** (motif : page_failed) : arrêté avant la fin de la fenêtre visée.
+- Passage mené jusqu'au bout de la fenêtre visée, sans échec.
 
 ## Écarts par motif
 
 | Motif | Jeux écartés |
 |---|---|
-| colonne_personne | 340 |
+| colonne_personne | 337 |
 | colonne_personne_probable | 6 |
-| licence_absente | 52 |
-| licence_cc_by_sa | 504 |
+| licence_absente | 55 |
+| licence_cc_by_sa | 510 |
 | licence_non_ouverte | 372 |
-| personnes_detectees | 973 |
+| personnes_detectees | 991 |
 
 ## Meilleurs candidats
 
@@ -29,6 +29,7 @@ Tri par éditeur (fédéral puis cantonal), nombre de clés de jointure détect�
 |---|---|---|---|---|---|---|---|---|
 | Primes de l’assurance-maladie | Office fédéral de la santé publique OFSP | confederation | terms_open | canton, tarif | http://publications.europa.eu/resource/authority/frequency/ANNUAL | non | — | [lien](https://opendata.swiss/dataset/13345431-7cd8-4427-85b6-daf52f3be2ea) |
 | Bildersammlung Annemarie Schwarzenbach | Bibliothèque nationale suisse BN | confederation | terms_open | canton, npa | http://publications.europa.eu/resource/authority/frequency/IRREG | non | — | [lien](https://opendata.swiss/dataset/933300d6-1ccd-476f-8027-07093c5a08c1) |
+| Inventaire des installations hydroélectriques historiques en Suisse | Office fédéral de l'énergie OFEN | confederation | terms_by | canton, commune | http://publications.europa.eu/resource/authority/frequency/NEVER | non | — | [lien](https://opendata.swiss/dataset/f15ea3ba-4676-4d0c-9b73-964eeea4abd2) |
 | Données de prévisions locales - Données ponctuelles | Office fédéral de météorologie et de climatologie MétéoSuisse | confederation | terms_by | npa | http://publications.europa.eu/resource/authority/frequency/CONT | non | — | [lien](https://opendata.swiss/dataset/13114d60-c1ae-423f-ade2-8bf6580a4973) |
 | Stations pluviométriques manuelles - Valeurs mesurées | Office fédéral de météorologie et de climatologie MétéoSuisse | confederation | terms_by | canton | http://publications.europa.eu/resource/authority/frequency/CONT | non | — | [lien](https://opendata.swiss/dataset/2223a5de-ae3b-4a3a-ae62-5336a23e53b0) |
 | Stations météorologiques automatiques - Valeurs mesurées | Office fédéral de météorologie et de climatologie MétéoSuisse | confederation | terms_by | canton | http://publications.europa.eu/resource/authority/frequency/CONT | non | — | [lien](https://opendata.swiss/dataset/367f76c4-05f7-43df-bab2-0ff3cd9596bb) |
@@ -56,7 +57,6 @@ Tri par éditeur (fédéral puis cantonal), nombre de clés de jointure détect�
 | Etudes de potentiel et publications sur l'utilisation de la chaleur des lacs et des eaux de surface | Office fédéral de l'énergie OFEN | confederation | terms_by | canton | http://publications.europa.eu/resource/authority/frequency/IRREG | non | — | [lien](https://opendata.swiss/dataset/0ea4bf46-f546-4cdc-9dbc-253eed4791e7) |
 | Collection Gugelmann (petits-maîtres suisses) | Bibliothèque nationale suisse BN | confederation | terms_open | canton | http://publications.europa.eu/resource/authority/frequency/IRREG | non | — | [lien](https://opendata.swiss/dataset/4431e4e4-caac-4ccc-bc23-3f2c6a4e122f) |
 | Kantonsblatt | Canton de Bâle-Ville | canton | attribution | canton, commune, npa | http://publications.europa.eu/resource/authority/frequency/DAILY | non | — | [lien](https://opendata.swiss/dataset/47fe2e83-7fe1-4340-b6fa-a53da019dad3) |
-| Notfalltreffpunkte Kanton Zug | Canton de Zoug | canton | terms_by | canton, commune, npa | — | non | — | [lien](https://opendata.swiss/dataset/8bfd652d-f013-48e4-a72d-a66091585bff) |
 
 ## Jeux de l'OFS — droits à confirmer
 

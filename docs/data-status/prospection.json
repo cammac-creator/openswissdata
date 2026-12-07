@@ -1,28 +1,28 @@
 {
-  "generated_on": "2026-11-30",
+  "generated_on": "2026-12-07",
   "source": "https://ckan.opendata.swiss/api/3/action/package_search",
   "run": {
-    "pages_read": 54,
+    "pages_read": 55,
     "page_size": 100,
     "max_pages": 55,
-    "start_page": 87,
+    "start_page": 142,
     "total_pages": 163,
-    "datasets_read": 5400,
-    "datasets_total_catalog": 16257,
+    "datasets_read": 5491,
+    "datasets_total_catalog": 16291,
     "coverage_ratio": 1,
-    "partial": true,
-    "stopped_reason": "page_failed"
+    "partial": false,
+    "stopped_reason": "ok"
   },
   "totals": {
-    "candidates": 14922,
-    "excluded": 2247,
+    "candidates": 15254,
+    "excluded": 2271,
     "excluded_by_motif": {
-      "colonne_personne": 340,
+      "colonne_personne": 337,
       "colonne_personne_probable": 6,
-      "licence_absente": 52,
-      "licence_cc_by_sa": 504,
+      "licence_absente": 55,
+      "licence_cc_by_sa": 510,
       "licence_non_ouverte": 372,
-      "personnes_detectees": 973
+      "personnes_detectees": 991
     }
   },
   "candidates": [
@@ -69,6 +69,29 @@
       "join_keys": [
         "canton",
         "npa"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "f15ea3ba-4676-4d0c-9b73-964eeea4abd2",
+      "title": "Inventaire des installations hydroélectriques historiques en Suisse",
+      "publisher": "Office fédéral de l'énergie OFEN",
+      "editor_level": "confederation",
+      "url": "https://opendata.swiss/dataset/f15ea3ba-4676-4d0c-9b73-964eeea4abd2",
+      "licence": "terms_by",
+      "formats": [
+        "CSV"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/NEVER",
+      "modified": null,
+      "join_keys": [
+        "canton",
+        "commune"
       ],
       "a_verifier_ofs": false,
       "a_verifier_personnes": "a_verifier",
@@ -812,7 +835,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-18T10:02:12.260000+00:00",
+      "modified": "2026-12-05T06:06:37.558000+00:00",
       "join_keys": [
         "canton",
         "ide"
@@ -847,7 +870,7 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-18T10:09:55.151000+00:00",
+      "modified": "2026-12-04T06:08:35.477000+00:00",
       "join_keys": [
         "canton",
         "ide"
@@ -1996,7 +2019,7 @@
         "XLS"
       ],
       "frequency": null,
-      "modified": "2026-10-11T10:04:50.335000+00:00",
+      "modified": "2026-12-06T11:05:32.517000+00:00",
       "join_keys": [
         "commune",
         "commune (titre)"
@@ -2139,45 +2162,10 @@
         "XLS"
       ],
       "frequency": null,
-      "modified": "2026-10-11T10:04:45.191000+00:00",
+      "modified": "2026-12-06T11:05:28.719000+00:00",
       "join_keys": [
         "canton",
         "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "4ffc39f0-8c35-4cdd-98bd-3ad5690a8d2f",
-      "title": "Schulanlagen nach Standort",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/4ffc39f0-8c35-4cdd-98bd-3ad5690a8d2f",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "GPX",
-        "JSON",
-        "JSON-LD",
-        "KML",
-        "N3",
-        "OCTET",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "TXT",
-        "XLS",
-        "ZIP"
-      ],
-      "frequency": null,
-      "modified": "2026-08-17T15:09:35.580000+00:00",
-      "join_keys": [
-        "commune",
-        "npa"
       ],
       "a_verifier_ofs": false,
       "a_verifier_personnes": "a_verifier",
@@ -2544,7 +2532,7 @@
         "XLS"
       ],
       "frequency": null,
-      "modified": "2026-10-11T10:04:59.229000+00:00",
+      "modified": "2026-12-06T11:05:42.828000+00:00",
       "join_keys": [
         "commune",
         "commune (titre)"
@@ -2804,7 +2792,7 @@
         "XLS"
       ],
       "frequency": null,
-      "modified": "2026-10-11T10:05:56.945000+00:00",
+      "modified": "2026-12-06T11:06:40.041000+00:00",
       "join_keys": [
         "commune",
         "commune (titre)"
@@ -3286,7 +3274,7 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/CONT",
-      "modified": "2026-11-18T17:30:44.203000+00:00",
+      "modified": "2026-12-04T17:31:12.525000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -3614,7 +3602,7 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-18T00:00:00+00:00",
+      "modified": "2026-12-05T00:00:00+00:00",
       "join_keys": [
         "commune"
       ],
@@ -3669,7 +3657,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-17T02:04:04.218000+00:00",
+      "modified": "2026-12-06T02:04:40.366000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -3785,7 +3773,7 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-17T02:03:42.704000+00:00",
+      "modified": "2026-12-06T02:04:11.942000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -3958,7 +3946,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-18T10:02:24.795000+00:00",
+      "modified": "2026-12-05T06:06:49.517000+00:00",
       "join_keys": [
         "ide"
       ],
@@ -3992,7 +3980,7 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/WEEKLY",
-      "modified": "2026-11-17T00:00:00+00:00",
+      "modified": "2026-12-05T00:00:00+00:00",
       "join_keys": [
         "npa"
       ],
@@ -4043,7 +4031,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/MONTHLY",
-      "modified": "2026-11-02T08:37:43.620000+00:00",
+      "modified": "2026-12-02T08:48:38.447000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -4077,7 +4065,7 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/MONTHLY",
-      "modified": "2026-11-18T02:17:05.913000+00:00",
+      "modified": "2026-12-04T02:17:48.505000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -4227,7 +4215,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-10-01T01:19:00.685000+00:00",
+      "modified": "2026-12-01T02:19:22.873000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -4295,6 +4283,35 @@
       "status_note": null,
       "csv_inspected": true,
       "hors_specialite": "clé communale seule"
+    },
+    {
+      "id": "1678238b-9c23-4f37-aaab-a409c8adbb45",
+      "title": "Vergabestatistik: Einzelvergaben",
+      "publisher": "Canton de Thurgovie",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/1678238b-9c23-4f37-aaab-a409c8adbb45",
+      "licence": "attribution",
+      "formats": [
+        "CSV",
+        "JSON",
+        "JSON-LD",
+        "N3",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "XLS"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
+      "modified": "2026-10-27T16:24:58+00:00",
+      "join_keys": [
+        "canton"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
     },
     {
       "id": "1fc17971-81f7-46bb-9184-dc1e51ab6f04",
@@ -4372,7 +4389,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-04-23T12:56:23.714000+00:00",
+      "modified": "2026-11-19T08:05:01.926000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -4546,7 +4563,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-11-16T23:01:39.721000+00:00",
+      "modified": "2026-12-06T23:02:42.844000+00:00",
       "join_keys": [
         "canton"
       ],
@@ -5039,7 +5056,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-07-21T14:11:48.655000+00:00",
+      "modified": "2026-11-30T12:22:17.984000+00:00",
       "join_keys": [
         "canton"
       ],
@@ -5445,7 +5462,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-11-16T23:01:40.548000+00:00",
+      "modified": "2026-12-06T23:02:31.983000+00:00",
       "join_keys": [
         "canton"
       ],
@@ -5682,7 +5699,7 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-11-17T00:00:00+00:00",
+      "modified": "2026-12-04T00:00:00+00:00",
       "join_keys": [
         "commune"
       ],
@@ -5711,7 +5728,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-10-05T09:50:56.052000+00:00",
+      "modified": "2026-11-19T12:24:02.163000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -6018,9 +6035,38 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
-      "modified": "2026-11-18T00:00:00+00:00",
+      "modified": "2026-12-06T00:00:00+00:00",
       "join_keys": [
         "npa"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "86b6f16f-996e-48f6-b628-7b82e3521ec6",
+      "title": "Abstimmungen Details",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/86b6f16f-996e-48f6-b628-7b82e3521ec6",
+      "licence": "attribution",
+      "formats": [
+        "CSV",
+        "JSON",
+        "JSON-LD",
+        "N3",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "XLS"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": "2026-12-01T11:00:05.990000+00:00",
+      "join_keys": [
+        "commune"
       ],
       "a_verifier_ofs": false,
       "a_verifier_personnes": "a_verifier",
@@ -7281,6 +7327,35 @@
       "hors_specialite": null
     },
     {
+      "id": "289d688f-0b92-4022-a328-6489ba688b5c",
+      "title": "StatRhena: Daten zum Oberrhein",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/289d688f-0b92-4022-a328-6489ba688b5c",
+      "licence": "attribution",
+      "formats": [
+        "CSV",
+        "JSON",
+        "JSON-LD",
+        "N3",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "XLS"
+      ],
+      "frequency": null,
+      "modified": "2026-12-02T15:02:28.265000+00:00",
+      "join_keys": [
+        "canton"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
       "id": "28e1e568-43e3-4032-be6b-7106a588efda",
       "title": "Betriebe nach Wirtschaftszweig",
       "publisher": "Canton de Zoug",
@@ -7399,7 +7474,7 @@
         "ZIP"
       ],
       "frequency": null,
-      "modified": "2026-10-14T09:18:21.515000+00:00",
+      "modified": "2026-11-23T13:57:39.795000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -8090,86 +8165,6 @@
       "modified": "2022-10-28T00:00:00+02:00",
       "join_keys": [
         "npa"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "57364cd5-a588-4f5b-bf49-97a73ad5fe81",
-      "title": "Hinweisinventar Bauten Kanton Thurgau (Stand 2019)",
-      "publisher": "Canton de Thurgovie",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/57364cd5-a588-4f5b-bf49-97a73ad5fe81",
-      "licence": "public_domain",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": null,
-      "modified": "2026-04-23T12:58:58.751000+00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "589b5202-c355-400a-a43b-e5428328711e",
-      "title": "Gebäudestatistik ab 2010 nach Politischen Gemeinden",
-      "publisher": "Canton de Thurgovie",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/589b5202-c355-400a-a43b-e5428328711e",
-      "licence": "attribution",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": null,
-      "modified": "2026-08-28T16:58:38+00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
-      "id": "5b39689c-23d2-47a0-8fe8-7eabfaf43a92",
-      "title": "Geburtenrate [pro 1000 Einw.]",
-      "publisher": "Amt für Statistik und Daten Kanton Zürich",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/5b39689c-23d2-47a0-8fe8-7eabfaf43a92",
-      "licence": "terms_by",
-      "formats": [
-        "CSV"
-      ],
-      "frequency": null,
-      "modified": "2026-03-27T13:45:12.105742+01:00",
-      "join_keys": [
-        "commune"
       ],
       "a_verifier_ofs": false,
       "a_verifier_personnes": "a_verifier",
