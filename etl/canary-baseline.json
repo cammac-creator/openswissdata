@@ -10,9 +10,9 @@
     "size": 1183985
   },
   "tares.duty_rates_01_30": {
-    "hash": "e03cf7650f2c6515fbf1b04f756a2e2af2898585731ff9ba23081fc262bd816f",
-    "checked_at": "2026-11-01T12:30:00.000Z",
-    "size": 10766498
+    "hash": "0e61d35235a27ca2b032619770076b2861068d7b79057327f652a77dc40aea1a",
+    "checked_at": "2026-12-07T21:00:00.000Z",
+    "size": 10751230
   },
   "tares.duty_rates_31_63": {
     "hash": "0776652b3ed369473109256365ca5fc91ac69382db4e262c5d2035beba1500c4",
@@ -55,14 +55,14 @@
     "size": 112749
   },
   "bfs.noga_2025": {
-    "hash": "56514a6b7ad2c16f0abd0e74cfc0f64ff28b3efd71a874cf904bfd3a291213ef",
-    "checked_at": "2026-10-21T10:00:00.000Z",
-    "size": 5669386
+    "hash": "d4a3e2b13d6237994f56a9cb92fb4c0cede72ca99ffb1b712e66576e8733af9e",
+    "checked_at": "2026-12-07T21:00:00.000Z",
+    "size": 5669874
   },
   "bfs.noga_2008": {
-    "hash": "8a80eee4e003fc2e9d1a5f2b59f88c1819c6fc37585739e771f191c12676eced",
-    "checked_at": "2026-10-21T10:00:00.000Z",
-    "size": 3601023
+    "hash": "1f4e070c33c88caed1afe201f0bfce4b927547ed319d8ab2a3ff18943637a149",
+    "checked_at": "2026-12-07T21:00:00.000Z",
+    "size": 3601095
   },
   "eurostat.nace21_rdf": {
     "hash": "91fb76d9c63feaf250c29d3e1d722b0d3b295602ba1d732c6634bf564c50e936",
