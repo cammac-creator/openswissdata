@@ -1,9 +1,10 @@
 {
- "description": "Promesses publiques d'OpenSwissData vérifiées après chaque collecte FINMA contre la donnée servie, par la tâche séparée verify-promises.yml et scripts/promesses/verifier.mjs (charte osd.Q01, version vérifiée du 02.10.2026). La fraîcheur FINMA n'est pas ici : la collecte la contrôle et l'alerte déjà. Ajouter une promesse est RELU ; en retirer une ou en assouplir une est F7 (BOUTON). Valeurs relevées sur la production le 02.10.2026 par l'audit de la charte. Organisme de surveillance (seuil 1 369 = 90 % des 1 521 lignes servies le 06.10.2026) et une promesse par catégorie du schéma livré (« other » exclue : toujours listée, vide par construction, bundle.ts) activés le 06.10.2026 après lecture des valeurs servies.",
+ "description": "Promesses publiques d'OpenSwissData vérifiées après chaque collecte FINMA contre la donnée servie, par la tâche séparée verify-promises.yml et scripts/promesses/verifier.mjs (charte osd.Q01, version vérifiée du 02.10.2026). La fraîcheur FINMA n'est pas ici : la collecte la contrôle et l'alerte déjà. Ajouter une promesse est RELU ; en retirer une ou en assouplir une est F7 (BOUTON). Valeurs relevées sur la production le 02.10.2026 par l'audit de la charte. Organisme de surveillance (seuil 1 369 = 90 % des 1 521 lignes servies le 06.10.2026) et une promesse par catégorie du schéma livré (« other » exclue : toujours listée, vide par construction, bundle.ts) activés le 06.10.2026 après lecture des valeurs servies. Liste des sanctions (statut « current », organisations, bateaux) ajoutée le 07.12.2026 : elle passe « out_of_date » sans relevé réussi depuis trois jours, cas qu'aucune alerte ne voyait si la collecte cessait de tourner ; vérifiée après chaque collecte FINMA, donc muette si GitHub suspend toutes les tâches du dépôt. Planchers = ceux de la collecte (etl/sanctions/build.ts), figés par tests/scripts/promesses-sanctions.test.ts.",
  "catalogues": {
   "finma": "https://www.openswissdata.com/api/catalog/finma",
   "tares": "https://www.openswissdata.com/api/catalog/tares",
-  "classifications": "https://www.openswissdata.com/api/catalog/classifications"
+  "classifications": "https://www.openswissdata.com/api/catalog/classifications",
+  "sanctions": "https://www.openswissdata.com/api/v1/sanctions"
  },
  "promesses": [
   {
@@ -227,6 +228,30 @@
    "champ": "entity_type_rows.infrastructure",
    "op": ">=",
    "valeur": 1
+  },
+  {
+   "id": "sanctions-a-jour",
+   "promesse": "Liste des sanctions du SECO (organisations et bateaux) relevée il y a moins de trois jours",
+   "catalogue": "sanctions",
+   "champ": "status",
+   "op": "==",
+   "valeur": "current"
+  },
+  {
+   "id": "sanctions-organisations",
+   "promesse": "Organisations de la liste des sanctions servies (plancher de la collecte, MIN_ORGANISATIONS ; 2 885 servies le 07.12.2026)",
+   "catalogue": "sanctions",
+   "champ": "entries.organisations",
+   "op": ">=",
+   "valeur": 2000
+  },
+  {
+   "id": "sanctions-bateaux",
+   "promesse": "Bateaux de la liste des sanctions servis (plancher de la collecte, MIN_VESSELS ; 708 servis le 07.12.2026)",
+   "catalogue": "sanctions",
+   "champ": "entries.vessels",
+   "op": ">=",
+   "valeur": 400
   }
  ],
  "en_attente": []
