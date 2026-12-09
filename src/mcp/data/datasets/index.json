@@ -213,7 +213,7 @@
         "postal_code"
       ],
       "rows": 64,
-      "edition": "2026-11-25"
+      "edition": "2026-12-09"
     },
     {
       "id": "bs-revenus-menages-commune",
@@ -528,8 +528,8 @@
       "keys": [
         "year"
       ],
-      "rows": 95,
-      "edition": "2026-11-03"
+      "rows": 96,
+      "edition": "2026-12-09"
     },
     {
       "id": "ofen-potentiel-solaire-communes",
@@ -2789,8 +2789,8 @@
       "keys": [
         "year"
       ],
-      "rows": 2756,
-      "edition": "2026-11-03"
+      "rows": 2782,
+      "edition": "2026-12-09"
     },
     {
       "id": "ofen-vul-propulsion-alternative",
@@ -2817,8 +2817,8 @@
       "keys": [
         "year"
       ],
-      "rows": 2106,
-      "edition": "2026-11-03"
+      "rows": 2132,
+      "edition": "2026-12-09"
     },
     {
       "id": "sg-comptes-ecoles-obligatoires",
@@ -3179,8 +3179,8 @@
       "keys": [
         "year"
       ],
-      "rows": 73920,
-      "edition": "2026-12-03"
+      "rows": 70128,
+      "edition": "2026-12-09"
     },
     {
       "id": "tg-comptage-trafic-routier-classes-vehicules",
@@ -3215,8 +3215,8 @@
       "keys": [
         "year"
       ],
-      "rows": 42480,
-      "edition": "2026-12-03"
+      "rows": 41232,
+      "edition": "2026-12-09"
     },
     {
       "id": "tg-comptes-communes-2020",
@@ -4663,8 +4663,8 @@
         "noga",
         "year"
       ],
-      "rows": 14408,
-      "edition": "2026-11-11"
+      "rows": 14566,
+      "edition": "2026-12-09"
     },
     {
       "id": "tg-prix-terrain-base-commune",
