@@ -78,7 +78,7 @@ La [procédure de sauvegarde et de reprise](docs/sauvegarde-et-reprise.md) disti
 
 ## Publication et contrôles
 
-`main` alimente Railway, qui attend les tests GitHub puis `/api/health/ready`. Un changement uniquement documentaire ou ETL peut être ignoré par les filtres de `railway.json` : le SHA de l’application demeure alors celui du dernier déploiement. Un push réussi ne prouve pas la publication.
+`main` alimente Railway, qui attend les tests GitHub puis `/api/health/ready`. Un changement uniquement documentaire ou ETL peut être ignoré par les chemins surveillés de `.railway/railway.ts` : le SHA de l’application demeure alors celui du dernier déploiement. Un push réussi ne prouve pas la publication.
 
 Après modification : tests adaptés, typage, build si application/site, `npm run security:public`, puis contrôle de la CI et de la version réellement servie à `/api/health/ready`. Vérifier les parcours concernés dans un navigateur, aussi sur mobile. Les contrôles `/ready` (démarrage), `/freshness` (FINMA) et `/deep` (diagnostic privé des dépendances externes) ont des rôles différents. `/deep` exige une session administrateur ; le bureau propose le contrôle dans Automatisations. Les moniteurs sans session utilisent `/ready` et `/freshness`, sans lancer d’appels Stripe ou R2.
 

@@ -89,6 +89,7 @@ Les cas « ça dépend » sont ceux de la ligne BOUTON. Hors de cette ligne, l'a
 
 ## Environnement et tests isolés — 26.09.2026
 - Node >=22.12 (>=22.23.4 pour construire le site, exigé par Astro depuis le 19.11.2026) ; CI/Railway sur Node 22. `README.md` décrit les commandes actuelles et les frontières entre application, ETL, données distribuées et fiches publiques.
+- 🚨 Réglage Railway : `.railway/railway.ts` (format « infrastructure as code », depuis le 09.12.2026 ; `railway.json` retiré). `railway config apply` SUPPRIME toute variable absente de `env` : une variable nouvelle s'y ajoute d'abord (`NOM: preserve()`), puis `railway config plan` relu (0 suppression) avant tout `apply` (F3). Jamais `railway config migrate --apply` (il perd `watchPatterns` et renomme le service).
 - Les clés de test sont éphémères et passées explicitement à la signature. Aucun remplacement, même temporaire, de `packages/schemas/openswissdata.pubkey.ed25519`. Ne pas injecter une clé de test dans l’environnement global d’une collecte.
 - `db:migrate` appelle le schéma et les migrations idempotentes de `getDb` ; l’ancienne migration Business manuelle n’est pas incluse. Base fictive et chemin distinct obligatoires pour les essais.
 - Ne pas lancer les tests racine en même temps que `npm run build` : le build réinstalle les dépendances Astro et peut faire disparaître temporairement son tsconfig. Terminer les tests avant le build, ou utiliser deux copies distinctes.
