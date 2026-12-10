@@ -1,23 +1,23 @@
 {
-  "version": "2026.12.09",
-  "collected_on": "2026-12-09",
-  "registry_rows": 2938,
-  "unique_uids": 2742,
+  "version": "2026.12.10",
+  "collected_on": "2026-12-10",
+  "registry_rows": 2937,
+  "unique_uids": 2741,
   "warning_rows": 2415,
   "populated_fields": {
-    "uid": 2854,
+    "uid": 2853,
     "lei": 788,
     "licence_date": 0,
     "status": 0,
-    "canton": 709,
-    "city": 2938,
+    "canton": 710,
+    "city": 2937,
     "address": 788
   },
   "entity_type_rows": {
     "bank": 510,
     "insurance": 208,
     "asset_manager_collective": 442,
-    "asset_manager_individual": 1608,
+    "asset_manager_individual": 1607,
     "securities_firm": 77,
     "fund_representative": 69,
     "supervisory_org": 4,
@@ -25,11 +25,11 @@
     "infrastructure": 13,
     "other": 0
   },
-  "supervisory_organisation_rows": 1518,
+  "supervisory_organisation_rows": 1517,
   "history": {
     "available_from": "2026-08-24",
-    "available_until": "2026-12-09",
-    "snapshots": 73,
+    "available_until": "2026-12-10",
+    "snapshots": 74,
     "gaps": [
       {
         "from": "2026.08.24",
@@ -47,9 +47,9 @@
         "anomaly_min_rows": 30,
         "anomaly_share": 0.01
       },
-      "computed_in_version": "2026.12.09",
+      "computed_in_version": "2026.12.10",
       "first_observed": "2026-07-24",
-      "last_observed": "2026-12-09",
+      "last_observed": "2026-12-10",
       "months": [
         {
           "month": "2026-07",
@@ -417,12 +417,12 @@
           "frozen_in_version": null,
           "days_in_month": 31,
           "first_observed": "2026-12-01",
-          "last_observed": "2026-12-09",
+          "last_observed": "2026-12-10",
           "partial": true,
           "registry": {
             "totals": {
               "added": 1,
-              "removed": 6,
+              "removed": 7,
               "licence_changed": 0,
               "name_changed": 2,
               "city_changed": 1,
@@ -441,7 +441,7 @@
               },
               "asset_manager_individual": {
                 "added": 1,
-                "removed": 2,
+                "removed": 3,
                 "licence_changed": 0,
                 "name_changed": 2,
                 "city_changed": 0,
@@ -468,8 +468,8 @@
               }
             },
             "reclassified_by_collection": 0,
-            "comparisons": 8,
-            "days_covered": 9,
+            "comparisons": 9,
+            "days_covered": 10,
             "complete": false
           },
           "warnings": {
@@ -477,11 +477,11 @@
             "appeared_late": 0,
             "removed": 0,
             "removed_possible_url_change": 0,
-            "comparisons": 8,
-            "days_covered": 9,
+            "comparisons": 9,
+            "days_covered": 10,
             "complete": false,
             "added_dated_in_month": 3,
-            "added_as_of": "2026.12.09"
+            "added_as_of": "2026.12.10"
           },
           "excluded": []
         }
