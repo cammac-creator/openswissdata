@@ -10,11 +10,17 @@
  *
  * L'adresse est comparée comme au CRM (`emailKey` : forme NFC, minuscules), sans retirer d'étiquette « + » ni
  * de point : deux adresses que le CRM sépare restent séparées. Sont lus :
- *  - les comptes `customers` de cette adresse, leur fiche interne (`crm_profiles.internal`) ;
+ *  - les comptes `customers` de cette adresse, leur fiche interne (`crm_profiles.internal`). Un compte ne naît
+ *    que d'un paiement confirmé par le webhook Stripe (`stripe-webhook.ts`) : c'est la seule attache sûre ;
  *  - leurs commandes réelles (`cs_live_*`) et d'essai (`cs_test_*`), leurs droits sur des jeux, leurs
  *    téléchargements ;
- *  - les applications MCP (`mcp_clients`) de cette adresse ou reliées à ces comptes, leur compteur de quota
- *    (`mcp_usage`) et leurs appels d'outils authentifiés (`events`, `mcp_tool_call`, 180 jours de garde).
+ *  - les applications MCP RELIÉES à ces comptes (`mcp_clients.customer_id`, posé par le webhook seul), leur
+ *    compteur de quota (`mcp_usage`) et leurs appels d'outils authentifiés (`events`, `mcp_tool_call`).
+ *
+ * Une application gratuite s'inscrit avec une adresse que personne ne vérifie (`register.ts`) : n'importe qui
+ * peut y écrire l'adresse d'un autre. Ces applications « déclarées » ne sont jamais mêlées à la fiche : ni leur
+ * usage, ni leur formule, ni leur date. Seul leur NOMBRE (actives) est rendu, à part, dans `declared_keys`, et
+ * elles ne font pas d'une adresse un client (relecture de sécurité du 11.12.2026).
  *
  * ## Ce que la fiche ne dit jamais
  *
@@ -71,14 +77,17 @@ export interface CorrespondentClient {
 
 export interface CorrespondentCard {
   version: typeof CORRESPONDENT_VERSION;
+  /** `client` : au moins un compte né d'un paiement. Sinon `unknown`. */
   kind: 'client' | 'unknown';
   /** Adresse du bureau, compte interne, ou compte qui n'a passé que des commandes d'essai. */
   internal: boolean;
+  /** Applications MCP actives inscrites sous cette adresse sans lien vérifié (adresse déclarée, non prouvée). */
+  declared_keys: number;
   client: CorrespondentClient | null;
 }
 
 /** Les clés de la fiche et du bloc client, dans l'ordre : la forme fermée, tenue par l'essai. */
-export const CARD_KEYS = ['version', 'kind', 'internal', 'client'] as const;
+export const CARD_KEYS = ['version', 'kind', 'internal', 'declared_keys', 'client'] as const;
 export const CLIENT_KEYS = [
   'plan', 'paying', 'subscriber', 'paid_orders', 'datasets_owned', 'active_keys', 'quota_left_month',
   'requests_7d', 'requests_month', 'last_request_on', 'downloads_30d', 'last_download_on', 'since', 'age_days',
@@ -107,7 +116,6 @@ const isoDay = (ms: number | null | undefined): string | null =>
 export function trendOf(last7: number, previous21: number, ageDays: number): CorrespondentTrend {
   if (ageDays < TREND_RULES.newBeforeDays) return 'new';
   if (last7 === 0 && previous21 === 0) return 'idle';
-  if (last7 === 0) return 'down';
   const weekly = previous21 / 3;
   if (weekly === 0) return last7 >= TREND_RULES.minDelta ? 'up' : 'stable';
   if (last7 >= weekly * TREND_RULES.upRatio && last7 - weekly >= TREND_RULES.minDelta) return 'up';
@@ -140,13 +148,22 @@ export function correspondentOf(rawEmail: string, now = Date.now()): Corresponde
     const ids = customers.map(r => r.id);
     const inIds = placeholders(ids.length);
 
-    const clients = db.prepare(
-      `SELECT client_id, tier, created_at, revoked_at, stripe_subscription_id FROM mcp_clients
-        WHERE crm_email_key(email)=?${ids.length ? ` OR customer_id IN (${inIds})` : ''}`,
-    ).all(asked, ...ids) as McpClientRow[];
+    // Applications reliées par le webhook à un compte de cette adresse : les seules dont l'usage est lu.
+    const clients = ids.length
+      ? db.prepare(
+        `SELECT client_id, tier, created_at, revoked_at, stripe_subscription_id FROM mcp_clients
+          WHERE customer_id IN (${inIds})`,
+      ).all(...ids) as McpClientRow[]
+      : [];
+    // Applications qui se réclament seulement de l'adresse : un nombre, rien d'autre.
+    const declaredKeys = (db.prepare(
+      `SELECT COUNT(*) n FROM mcp_clients
+        WHERE crm_email_key(email)=? AND revoked_at IS NULL
+          ${ids.length ? `AND (customer_id IS NULL OR customer_id NOT IN (${inIds}))` : ''}`,
+    ).get(asked, ...ids) as { n: number }).n;
 
-    if (!customers.length && !clients.length) {
-      return { version: CORRESPONDENT_VERSION, kind: 'unknown', internal: ownerAddress, client: null };
+    if (!customers.length) {
+      return { version: CORRESPONDENT_VERSION, kind: 'unknown', internal: ownerAddress, declared_keys: declaredKeys, client: null };
     }
 
     const orders = ids.length
@@ -208,6 +225,7 @@ export function correspondentOf(rawEmail: string, now = Date.now()): Corresponde
       version: CORRESPONDENT_VERSION,
       kind: 'client',
       internal,
+      declared_keys: declaredKeys,
       client: {
         plan,
         paying: orders.paid > 0 || subscriber,

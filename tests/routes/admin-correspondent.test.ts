@@ -43,7 +43,7 @@ function seed() {
   order(anna, "cs_live_bbb", 4900, 4900); // remboursée en entier : ne compte pas
   db.prepare("INSERT INTO entitlements (customer_id,dataset_id,order_id,created_at) VALUES (?,?,?,?)").run(anna, "jeu-a", o1, NOW - 40 * DAY);
   db.prepare("INSERT INTO download_activity (customer_id,dataset_id,version,order_id,source,created_at) VALUES (?,?,?,?,?,?)").run(anna, "jeu-a", "1", o1, "account", NOW - 3 * DAY);
-  client("cli_anna_pro", "anna@exemple-invente.ch", "pro", NOW - 100 * DAY);
+  client("cli_anna_pro", "anna@exemple-invente.ch", "pro", NOW - 100 * DAY, { customer: anna });
   client("cli_anna_old", "autre@exemple-invente.ch", "free", NOW - 110 * DAY, { revoked: NOW - 50 * DAY, customer: anna });
   db.prepare("INSERT INTO mcp_usage (client_id,day_bucket,day_count,month_bucket,month_count,total_count,last_reset,updated_at) VALUES (?,?,?,?,?,?,?,?)")
     .run("cli_anna_pro", "2000-01-01", 1, month, 250, 900, NOW - 2 * DAY, NOW - 2 * DAY);
@@ -52,9 +52,20 @@ function seed() {
   calls("cli_anna_pro", 1, 30);
   calls("cli_anna_pro", 10, 15);
   calls("cli_anna_pro", 40, 500); // hors des 28 jours
+  // Un inconnu inscrit une application gratuite avec l'adresse d'Anna (adresse non vérifiée) : jamais mêlée.
+  client("cli_usurpe", "anna@exemple-invente.ch", "business", NOW - 200 * DAY);
+  db.prepare("INSERT INTO mcp_usage (client_id,day_bucket,day_count,month_bucket,month_count,total_count,last_reset,updated_at) VALUES (?,?,?,?,?,?,?,?)")
+    .run("cli_usurpe", "2000-01-01", 1, month, 5000, 5000, NOW, NOW);
+  calls("cli_usurpe", 1, 400);
+  // Une adresse qui n'a que des inscriptions déclarées : pas une cliente.
+  client("cli_decl", "decl@exemple-invente.ch", "free", NOW - 20 * DAY);
+  calls("cli_decl", 1, 7);
+  // Adresse accentuée, enregistrée en forme composée (NFC).
+  customer("zo\u00e9@exemple-invente.ch", NOW - 30 * DAY);
 
-  // Abonnée Business, sans compte d'achat ; son compteur date du mois passé.
-  client("cli_bea_biz", "bea@exemple-invente.ch", "business", NOW - 60 * DAY, { sub: "sub_invente" });
+  // Abonnée Business (compte né de l'abonnement) ; son compteur date du mois passé.
+  const bea = customer("bea@exemple-invente.ch", NOW - 60 * DAY);
+  client("cli_bea_biz", "bea@exemple-invente.ch", "business", NOW - 60 * DAY, { sub: "sub_invente", customer: bea });
   db.prepare("INSERT INTO mcp_usage (client_id,day_bucket,day_count,month_bucket,month_count,total_count,last_reset,updated_at) VALUES (?,?,?,?,?,?,?,?)")
     .run("cli_bea_biz", "2000-01-01", 1, "2000-01", 4000, 4000, NOW - 40 * DAY, NOW - 40 * DAY);
   calls("cli_bea_biz", 15, 12);
@@ -66,7 +77,7 @@ function seed() {
   // Un tiers, qui ne doit jamais déborder sur une autre fiche.
   const tiers = customer("tiers@exemple-invente.ch", NOW - 300 * DAY);
   order(tiers, "cs_live_tiers", 19900);
-  client("cli_tiers", "tiers@exemple-invente.ch", "business", NOW - 300 * DAY, { sub: "sub_tiers" });
+  client("cli_tiers", "tiers@exemple-invente.ch", "business", NOW - 300 * DAY, { sub: "sub_tiers", customer: tiers });
   calls("cli_tiers", 1, 99);
 }
 
@@ -90,7 +101,7 @@ describe("POST /api/admin/correspondent", () => {
   afterEach(() => {
     closeDb();
     rmSync(tmp, { recursive: true, force: true });
-    for (const k of ["DATABASE_PATH", "OSD_BUREAU_CONTEXT_TOKEN", "ADMIN_SECRET", "ADMIN_EMAILS"]) delete process.env[k];
+    for (const k of ["DATABASE_PATH", "OSD_BUREAU_CONTEXT_TOKEN", "ADMIN_SECRET", "ADMIN_EMAILS", "MCP_BEARER_TOKEN"]) delete process.env[k];
   });
 
   it("sans le bon jeton : exactement la réponse d'une route absente", async () => {
@@ -108,7 +119,8 @@ describe("POST /api/admin/correspondent", () => {
   });
 
   it("porte dormante : jeton absent, trop court, ou égal à un autre secret", async () => {
-    for (const value of [undefined, "court-0123456789", ADMIN, ` ${TOKEN}`]) {
+    process.env.MCP_BEARER_TOKEN = "mcp-porteur-invente-0123456789abcdef";
+    for (const value of [undefined, "court-0123456789", ADMIN, process.env.MCP_BEARER_TOKEN, ` ${TOKEN}`]) {
       if (value === undefined) delete process.env.OSD_BUREAU_CONTEXT_TOKEN;
       else process.env.OSD_BUREAU_CONTEXT_TOKEN = value;
       const res = await post(createApp({ webRoot }), { email: "anna@exemple-invente.ch" }, value ?? TOKEN);
@@ -152,7 +164,7 @@ describe("POST /api/admin/correspondent", () => {
     expect(res.status).toBe(200);
     expect(res.headers.get("cache-control")).toContain("no-store");
     const body = await res.json();
-    expect(body).toEqual({ version: 1, kind: "unknown", internal: false, client: null });
+    expect(body).toEqual({ version: 1, kind: "unknown", internal: false, declared_keys: 0, client: null });
     expect(Object.keys(body)).toEqual([...CARD_KEYS]);
   });
 
@@ -164,6 +176,8 @@ describe("POST /api/admin/correspondent", () => {
     expect(Object.keys(body.client)).toEqual([...CLIENT_KEYS]);
     expect(body.kind).toBe("client");
     expect(body.internal).toBe(false);
+    // L'application inscrite par un inconnu avec son adresse n'est qu'un nombre, sans usage ni formule.
+    expect(body.declared_keys).toBe(1);
     expect(body.client).toMatchObject({
       plan: "pro", paying: true, subscriber: false, paid_orders: 1, datasets_owned: 1, active_keys: 1,
       quota_left_month: 10_000 - 250, requests_7d: 30, requests_month: 250, downloads_30d: 1,
@@ -172,7 +186,7 @@ describe("POST /api/admin/correspondent", () => {
     expect(body.client.last_request_on).toBe(new Date(NOW - 2 * DAY).toISOString().slice(0, 10));
     expect(body.client.last_download_on).toBe(new Date(NOW - 3 * DAY).toISOString().slice(0, 10));
     expect(body.client.since).toBe(new Date(NOW - 120 * DAY).toISOString().slice(0, 10));
-    for (const leak of ["anna", "autre@", "cli_", "cs_live", "9900", "jeu-a", "sub_", "tiers"]) expect(text).not.toContain(leak);
+    for (const leak of ["anna", "autre@", "cli_", "cs_live", "9900", "jeu-a", "sub_", "tiers", "usurpe"]) expect(text).not.toContain(leak);
   });
 
   it("une abonnée : mois passé = 0 ce mois-ci, plafond entier, baisse", async () => {
@@ -186,22 +200,30 @@ describe("POST /api/admin/correspondent", () => {
   it("commandes d'essai seulement : interne ; adresse du bureau : interne même inconnue", () => {
     expect(correspondentOf("essai@exemple-invente.ch", NOW)).toMatchObject({ internal: true, client: { plan: "account", paying: false, trend: "new" } });
     process.env.ADMIN_EMAILS = "bureau@exemple-invente.ch";
-    expect(correspondentOf("bureau@exemple-invente.ch", NOW)).toEqual({ version: 1, kind: "unknown", internal: true, client: null });
+    expect(correspondentOf("bureau@exemple-invente.ch", NOW)).toEqual({ version: 1, kind: "unknown", internal: true, declared_keys: 0, client: null });
   });
 
   it("correspondance exacte : une étiquette « + » ou un autre domaine ne retrouvent personne", () => {
     expect(correspondentOf("anna+x@exemple-invente.ch", NOW).kind).toBe("unknown");
     expect(correspondentOf("anna@exemple-invente.com", NOW).kind).toBe("unknown");
+    // Forme décomposée (e + accent combinant) : la même adresse, comme au CRM.
+    expect(correspondentOf("zoe\u0301@exemple-invente.ch", NOW).kind).toBe("client");
+  });
+
+  it("adresse seulement déclarée par une inscription gratuite : pas une cliente, un nombre seulement", () => {
+    expect(correspondentOf("decl@exemple-invente.ch", NOW)).toEqual({ version: 1, kind: "unknown", internal: false, declared_keys: 1, client: null });
   });
 
   it("plafond par heure : 429 au-delà, sans lire l'adresse", async () => {
     const app = createApp({ webRoot });
-    for (let i = 0; i < HOURLY_CEILING; i++) expect((await post(app, { email: "x@y.ch" })).status).toBe(200);
+    for (let i = 0; i < HOURLY_CEILING - 1; i++) expect((await post(app, { email: "x@y.ch" })).status).toBe(200);
+    // Avant le dernier passage permis : des passages sans jeton ou avec un faux ne consomment rien.
+    for (let i = 0; i < 5; i++) expect((await post(app, { email: "x@y.ch" }, i % 2 ? null : "faux")).status).toBe(404);
+    expect((await post(app, { email: "x@y.ch" })).status).toBe(200);
     const res = await post(app, { email: "anna@exemple-invente.ch" });
     expect(res.status).toBe(429);
+    expect(res.headers.get("retry-after")).toMatch(/^\d+$/);
     expect(await res.text()).not.toContain("anna");
-    // Un passage sans jeton reste un 404 et ne consomme rien.
-    expect((await post(app, { email: "x@y.ch" }, null)).status).toBe(404);
   });
 });
 
@@ -210,6 +232,8 @@ describe("tendance", () => {
     expect(trendOf(50, 0, 5)).toBe("new");
     expect(trendOf(0, 0, 30)).toBe("idle");
     expect(trendOf(0, 9, 30)).toBe("down");
+    expect(trendOf(0, 1, 30)).toBe("stable");
+    expect(trendOf(0, 6, 30)).toBe("stable");
     expect(trendOf(2, 0, 30)).toBe("stable");
     expect(trendOf(3, 0, 30)).toBe("up");
     expect(trendOf(30, 15, 30)).toBe("up");

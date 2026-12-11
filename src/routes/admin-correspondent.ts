@@ -33,7 +33,11 @@ export const HOURLY_CEILING = 120;
 const HOUR_MS = 3_600_000;
 
 /** Les autres secrets du serveur : un jeton du bureau posé à la même valeur que l'un d'eux laisse la porte fermée. */
-const OTHER_SECRETS = ['ADMIN_SECRET', 'SESSION_SECRET', 'GUICHET_JETON', 'OAUTH_SIGNING_SECRET', 'WATERMARK_SECRET'] as const;
+const OTHER_SECRETS = [
+  'ADMIN_SECRET', 'MCP_BEARER_TOKEN', 'SESSION_SECRET', 'GUICHET_JETON', 'OAUTH_SIGNING_SECRET', 'WATERMARK_SECRET',
+  'OSD_BACKUP_KEY', 'OSD_SIGNING_KEY_ED25519', 'OSD_VEILLE_TELEGRAM_TOKEN', 'STRIPE_SECRET_KEY',
+  'STRIPE_WEBHOOK_SECRET', 'RESEND_API_KEY', 'R2_SECRET_ACCESS_KEY', 'ZEFIX_REST_PASSWORD',
+] as const;
 
 const digest = (value: string) => createHash('sha256').update(value, 'utf8').digest();
 
