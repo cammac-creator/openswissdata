@@ -239,6 +239,7 @@ describe("tendance", () => {
     expect(trendOf(0, 1, 30)).toBe("stable");
     expect(trendOf(0, 6, 30)).toBe("stable");
     expect(trendOf(2, 3, 30)).toBe("stable");
+    expect(trendOf(14, 30, 30)).toBe("stable");
     expect(trendOf(4, 21, 30)).toBe("stable");
     expect(trendOf(50, 0, 13)).toBe("new");
     expect(trendOf(0, 0, 14)).toBe("idle");
