@@ -52,6 +52,9 @@ function seed() {
   calls("cli_anna_pro", 1, 30);
   calls("cli_anna_pro", 10, 15);
   calls("cli_anna_pro", 40, 500); // hors des 28 jours
+  // Un événement « client » (écrit par un navigateur) au nom réservé ne compte jamais.
+  db.prepare("INSERT INTO events (kind,name,status,meta_json,origin,ts) VALUES ('custom','mcp_tool_call',200,?,'client',?)")
+    .run(JSON.stringify({ client_id: "cli_anna_pro" }), NOW - DAY);
   // Un inconnu inscrit une application gratuite avec l'adresse d'Anna (adresse non vérifiée) : jamais mêlée.
   client("cli_usurpe", "anna@exemple-invente.ch", "business", NOW - 200 * DAY);
   db.prepare("INSERT INTO mcp_usage (client_id,day_bucket,day_count,month_bucket,month_count,total_count,last_reset,updated_at) VALUES (?,?,?,?,?,?,?,?)")
@@ -72,7 +75,8 @@ function seed() {
 
   // Compte d'essai seulement : interne.
   const test = customer("essai@exemple-invente.ch", NOW - 5 * DAY);
-  order(test, "cs_test_zzz", 9900);
+  const testOrder = order(test, "cs_test_zzz", 9900);
+  db.prepare("INSERT INTO entitlements (customer_id,dataset_id,order_id,created_at) VALUES (?,?,?,?)").run(test, "jeu-b", testOrder, NOW - 5 * DAY);
 
   // Un tiers, qui ne doit jamais déborder sur une autre fiche.
   const tiers = customer("tiers@exemple-invente.ch", NOW - 300 * DAY);
@@ -198,7 +202,7 @@ describe("POST /api/admin/correspondent", () => {
   });
 
   it("commandes d'essai seulement : interne ; adresse du bureau : interne même inconnue", () => {
-    expect(correspondentOf("essai@exemple-invente.ch", NOW)).toMatchObject({ internal: true, client: { plan: "account", paying: false, trend: "new" } });
+    expect(correspondentOf("essai@exemple-invente.ch", NOW)).toMatchObject({ internal: true, client: { plan: "account", paying: false, datasets_owned: 0, trend: "new" } });
     process.env.ADMIN_EMAILS = "bureau@exemple-invente.ch";
     expect(correspondentOf("bureau@exemple-invente.ch", NOW)).toEqual({ version: 1, kind: "unknown", internal: true, declared_keys: 0, client: null });
   });
@@ -234,6 +238,10 @@ describe("tendance", () => {
     expect(trendOf(0, 9, 30)).toBe("down");
     expect(trendOf(0, 1, 30)).toBe("stable");
     expect(trendOf(0, 6, 30)).toBe("stable");
+    expect(trendOf(2, 3, 30)).toBe("stable");
+    expect(trendOf(4, 21, 30)).toBe("stable");
+    expect(trendOf(50, 0, 13)).toBe("new");
+    expect(trendOf(0, 0, 14)).toBe("idle");
     expect(trendOf(2, 0, 30)).toBe("stable");
     expect(trendOf(3, 0, 30)).toBe("up");
     expect(trendOf(30, 15, 30)).toBe("up");

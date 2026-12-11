@@ -177,7 +177,11 @@ export function correspondentOf(rawEmail: string, now = Date.now()): Corresponde
       : { paid: 0, live: 0, test: 0 };
 
     const datasetsOwned = ids.length
-      ? (db.prepare(`SELECT COUNT(DISTINCT dataset_id) n FROM entitlements WHERE customer_id IN (${inIds})`).get(...ids) as { n: number }).n
+      ? (db.prepare(
+        `SELECT COUNT(DISTINCT e.dataset_id) n FROM entitlements e
+           JOIN orders o ON o.id=e.order_id AND o.stripe_session_id GLOB 'cs_live_*'
+          WHERE e.customer_id IN (${inIds})`,
+      ).get(...ids) as { n: number }).n
       : 0;
     const downloads = ids.length
       ? db.prepare(
@@ -204,7 +208,7 @@ export function correspondentOf(rawEmail: string, now = Date.now()): Corresponde
         `SELECT COALESCE(SUM(CASE WHEN ts>=? THEN 1 ELSE 0 END),0) last7,
                 COALESCE(SUM(CASE WHEN ts<? THEN 1 ELSE 0 END),0) previous21
            FROM events
-          WHERE name='mcp_tool_call' AND ts>=? AND ts<=?
+          WHERE name='mcp_tool_call' AND ts>=? AND ts<=? AND origin IN ('server','legacy')
             AND json_extract(meta_json,'$.client_id') IN (${inClients})`,
       ).get(now - 7 * DAY_MS, now - 7 * DAY_MS, now - 28 * DAY_MS, now, ...clientIds) as { last7: number; previous21: number }
       : { last7: 0, previous21: 0 };
