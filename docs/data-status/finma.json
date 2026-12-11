@@ -1,17 +1,17 @@
 {
-  "version": "2026.12.10",
-  "collected_on": "2026-12-10",
+  "version": "2026.12.11",
+  "collected_on": "2026-12-11",
   "registry_rows": 2937,
   "unique_uids": 2741,
-  "warning_rows": 2415,
+  "warning_rows": 2417,
   "populated_fields": {
     "uid": 2853,
-    "lei": 788,
+    "lei": 787,
     "licence_date": 0,
     "status": 0,
-    "canton": 710,
+    "canton": 712,
     "city": 2937,
-    "address": 788
+    "address": 787
   },
   "entity_type_rows": {
     "bank": 510,
@@ -28,8 +28,8 @@
   "supervisory_organisation_rows": 1517,
   "history": {
     "available_from": "2026-08-24",
-    "available_until": "2026-12-10",
-    "snapshots": 74,
+    "available_until": "2026-12-11",
+    "snapshots": 75,
     "gaps": [
       {
         "from": "2026.08.24",
@@ -47,9 +47,9 @@
         "anomaly_min_rows": 30,
         "anomaly_share": 0.01
       },
-      "computed_in_version": "2026.12.10",
+      "computed_in_version": "2026.12.11",
       "first_observed": "2026-07-24",
-      "last_observed": "2026-12-10",
+      "last_observed": "2026-12-11",
       "months": [
         {
           "month": "2026-07",
@@ -417,7 +417,7 @@
           "frozen_in_version": null,
           "days_in_month": 31,
           "first_observed": "2026-12-01",
-          "last_observed": "2026-12-10",
+          "last_observed": "2026-12-11",
           "partial": true,
           "registry": {
             "totals": {
@@ -468,20 +468,20 @@
               }
             },
             "reclassified_by_collection": 0,
-            "comparisons": 9,
-            "days_covered": 10,
+            "comparisons": 10,
+            "days_covered": 11,
             "complete": false
           },
           "warnings": {
-            "appeared": 3,
+            "appeared": 5,
             "appeared_late": 0,
             "removed": 0,
             "removed_possible_url_change": 0,
-            "comparisons": 9,
-            "days_covered": 10,
+            "comparisons": 10,
+            "days_covered": 11,
             "complete": false,
-            "added_dated_in_month": 3,
-            "added_as_of": "2026.12.10"
+            "added_dated_in_month": 5,
+            "added_as_of": "2026.12.11"
           },
           "excluded": []
         }
