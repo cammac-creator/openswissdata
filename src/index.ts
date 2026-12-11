@@ -13,6 +13,7 @@ import { existsSync } from "node:fs";
 import { healthRoute } from "./routes/health.js";
 import { catalogRoute } from "./routes/catalog.js";
 import { adminRoute } from "./routes/admin.js";
+import { adminCorrespondentRoute } from "./routes/admin-correspondent.js";
 import { adminStatsRoute } from "./routes/admin-stats.js";
 import { adminLettersRoute } from "./routes/admin-letters.js";
 import { crmRoute } from "./routes/crm.js";
@@ -264,6 +265,8 @@ export function createApp({webRoot="./web/dist"}:{webRoot?:string}={}) {
   app.route("/api/catalog", catalogRoute);
   // Lecture seule, limitée par réseau, sans jeton (tâche osd.donnees, tâche B3).
   app.route("/api/v1", apiV1Route);
+  // Fiche d'une adresse pour le Courrier du bureau : jeton à part, 404 sans lui (src/routes/admin-correspondent.ts).
+  app.route("/api/admin/correspondent", adminCorrespondentRoute);
   app.route("/api/admin", adminRoute);
   app.route("/api/admin/stats", adminStatsRoute);
   app.route("/api/admin/letters", adminLettersRoute);
