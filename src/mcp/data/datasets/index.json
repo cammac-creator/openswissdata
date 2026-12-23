@@ -213,7 +213,7 @@
         "postal_code"
       ],
       "rows": 64,
-      "edition": "2026-12-09"
+      "edition": "2026-12-23"
     },
     {
       "id": "bs-revenus-menages-commune",
@@ -3179,8 +3179,8 @@
       "keys": [
         "year"
       ],
-      "rows": 70128,
-      "edition": "2026-12-09"
+      "rows": 71904,
+      "edition": "2026-12-23"
     },
     {
       "id": "tg-comptage-trafic-routier-classes-vehicules",
@@ -3215,8 +3215,8 @@
       "keys": [
         "year"
       ],
-      "rows": 41232,
-      "edition": "2026-12-09"
+      "rows": 42144,
+      "edition": "2026-12-23"
     },
     {
       "id": "tg-comptes-communes-2020",
