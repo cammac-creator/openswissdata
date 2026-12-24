@@ -23,7 +23,9 @@ Contrôles d'intégration rouges sur les deux kits (`npm audit --audit-level=low
 - Les deux kits : `vite` 8.3.5 → 8.4.6 (GHSA-p4f5-76q4-ffq7, critique, serveur de développement exposé au réseau), dépendance de développement de Vitest ; suivent `rolldown`, `postcss` et `source-map-js`, sans version majeure.
 - `sdks/mcp-server` : `hono` 4.13.18 → 4.13.28 (GHSA-fchq-xxfc-3c5m, faible, adaptateurs AWS Lambda non utilisés ici), sous `@modelcontextprotocol/sdk`.
 - Lockfiles seulement, par `npm audit fix` : aucune déclaration changée, aucune nouvelle version de paquet publiée (le lockfile n'entre pas dans l'archive publiée).
-- Non traités ici : les avis de l'application et du site (`domutils`, `semver`, `hono`, `vite`, `css-what`, `postcss-selector-parser`), relevés par le contrôle hebdomadaire ; leur correction redéploie le service et demande la suite complète.
+- Non traités ici : les avis de l'application et du site. `semver`, `vite` et `css-what` sont relevés par le contrôle hebdomadaire du 21.12 ; `domutils`, `hono` et `postcss-selector-parser` sont parus le 22.12 et relevés par `npm audit` le 24.12. Leur correction change le code servi et demande la suite complète.
+- Deux entrées optionnelles de développement s'ajoutent par kit, déclarées par `rolldown` et `vite` : `@rolldown/binding-wasm32-wasi` et `napi-windows-process-start-time`.
+- Un `package-lock.json` de sous-dossier semble suffire à relancer un déploiement Railway (vu au 04.12.2026) : contrôler la santé du service après fusion.
 - Preuves : sous Node 22.23.4, `npm ci`, typage, tests (12 et 22), construction, contenu du paquet verts et `npm audit --audit-level=low` à 0 avis pour chacun.
 
 ## Mise à jour du 04.12.2026
