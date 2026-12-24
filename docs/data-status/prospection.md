@@ -1,12 +1,12 @@
 # Prospection de nouvelles sources publiques (opendata.swiss)
 
-Généré le 2026-12-07 · tâche osd.prospection. Catalogue interrogé par l'API CKAN officielle d'opendata.swiss (`package_search`), jamais de données servies modifiées par ce rapport.
+Généré le 2026-12-21 · tâche osd.prospection. Catalogue interrogé par l'API CKAN officielle d'opendata.swiss (`package_search`), jamais de données servies modifiées par ce rapport.
 
-- Ce passage : 55 / 55 pages lues (à partir de la page 142 sur 163 au total), 5491 jeux lus (100 jeux par page).
-- Couverture cumulée : 100.0 % du catalogue (16291 jeux)
-- Candidats cumulés (licence ouverte, aucun marqueur de personnes détecté dans le texte, aucune colonne de personne dans les en-têtes LUS — un en-tête jamais lu n'est jamais affirmé propre) : 15254 — 300 passent le filtre public (éditeur fédéral ou cantonal, au moins une clé de jointure, et au moins un en-tête CSV inspecté avec succès — décision de l'intégrateur du 07.10.2026) et sont conservés en détail dans `prospection.json` (plafond 300), 30 de chaque groupe (non-OFS, OFS) montrés dans les tableaux plus bas.
-- Hors spécialité parmi les 300 candidats gardés : 75 (statistique d'un éditeur cantonal ou communal ventilée par commune ou par numéro postal, sans autre clé de jointure ni mot d'une liste officielle, de la douane ou du commerce extérieur dans le titre). Ces jeux restent dans `prospection.json`, avec leur motif (`hors_specialite`), mais ne sont plus proposés à l'examen ; la colonne « Statut » reprend ce motif quand un tel jeu figure dans un tableau ci-dessous.
-- Jeux écartés (cumulé) : 2271
+- Ce passage : 55 / 55 pages lues (à partir de la page 106 sur 162 au total), 5500 jeux lus (100 jeux par page).
+- Couverture cumulée : 100.0 % du catalogue (16161 jeux)
+- Candidats cumulés (licence ouverte, aucun marqueur de personnes détecté dans le texte, aucune colonne de personne dans les en-têtes LUS — un en-tête jamais lu n'est jamais affirmé propre) : 14644 — 300 passent le filtre public (éditeur fédéral ou cantonal, au moins une clé de jointure, et au moins un en-tête CSV inspecté avec succès — décision de l'intégrateur du 07.10.2026) et sont conservés en détail dans `prospection.json` (plafond 300), 30 de chaque groupe (non-OFS, OFS) montrés dans les tableaux plus bas.
+- Hors spécialité parmi les 300 candidats gardés : 64 (statistique d'un éditeur cantonal ou communal ventilée par commune ou par numéro postal, sans autre clé de jointure ni mot d'une liste officielle, de la douane ou du commerce extérieur dans le titre). Ces jeux restent dans `prospection.json`, avec leur motif (`hors_specialite`), mais ne sont plus proposés à l'examen ; la colonne « Statut » reprend ce motif quand un tel jeu figure dans un tableau ci-dessous.
+- Jeux écartés (cumulé) : 2270
 - Jeux déjà au registre des sources (cumulé) : 10
 - Passage mené jusqu'au bout de la fenêtre visée, sans échec.
 
@@ -14,12 +14,12 @@ Généré le 2026-12-07 · tâche osd.prospection. Catalogue interrogé par l'AP
 
 | Motif | Jeux écartés |
 |---|---|
-| colonne_personne | 337 |
+| colonne_personne | 333 |
 | colonne_personne_probable | 6 |
-| licence_absente | 55 |
-| licence_cc_by_sa | 510 |
+| licence_absente | 53 |
+| licence_cc_by_sa | 532 |
 | licence_non_ouverte | 372 |
-| personnes_detectees | 991 |
+| personnes_detectees | 974 |
 
 ## Meilleurs candidats
 

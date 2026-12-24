@@ -1,23 +1,23 @@
 {
-  "version": "2026.12.11",
-  "collected_on": "2026-12-11",
-  "registry_rows": 2937,
-  "unique_uids": 2741,
-  "warning_rows": 2417,
+  "version": "2026.12.24",
+  "collected_on": "2026-12-24",
+  "registry_rows": 2938,
+  "unique_uids": 2742,
+  "warning_rows": 2424,
   "populated_fields": {
-    "uid": 2853,
+    "uid": 2854,
     "lei": 787,
     "licence_date": 0,
     "status": 0,
-    "canton": 712,
-    "city": 2937,
+    "canton": 779,
+    "city": 2938,
     "address": 787
   },
   "entity_type_rows": {
-    "bank": 510,
+    "bank": 511,
     "insurance": 208,
-    "asset_manager_collective": 442,
-    "asset_manager_individual": 1607,
+    "asset_manager_collective": 440,
+    "asset_manager_individual": 1609,
     "securities_firm": 77,
     "fund_representative": 69,
     "supervisory_org": 4,
@@ -25,11 +25,11 @@
     "infrastructure": 13,
     "other": 0
   },
-  "supervisory_organisation_rows": 1517,
+  "supervisory_organisation_rows": 1518,
   "history": {
     "available_from": "2026-08-24",
-    "available_until": "2026-12-11",
-    "snapshots": 75,
+    "available_until": "2026-12-24",
+    "snapshots": 87,
     "gaps": [
       {
         "from": "2026.08.24",
@@ -47,9 +47,9 @@
         "anomaly_min_rows": 30,
         "anomaly_share": 0.01
       },
-      "computed_in_version": "2026.12.11",
+      "computed_in_version": "2026.12.24",
       "first_observed": "2026-07-24",
-      "last_observed": "2026-12-11",
+      "last_observed": "2026-12-24",
       "months": [
         {
           "month": "2026-07",
@@ -417,21 +417,21 @@
           "frozen_in_version": null,
           "days_in_month": 31,
           "first_observed": "2026-12-01",
-          "last_observed": "2026-12-11",
+          "last_observed": "2026-12-24",
           "partial": true,
           "registry": {
             "totals": {
-              "added": 1,
-              "removed": 7,
-              "licence_changed": 0,
-              "name_changed": 2,
-              "city_changed": 1,
+              "added": 5,
+              "removed": 10,
+              "licence_changed": 1,
+              "name_changed": 4,
+              "city_changed": 2,
               "status_changed": 0,
               "address_changed": 0
             },
             "by_category": {
               "bank": {
-                "added": 0,
+                "added": 1,
                 "removed": 1,
                 "licence_changed": 0,
                 "name_changed": 0,
@@ -440,17 +440,17 @@
                 "address_changed": 0
               },
               "asset_manager_individual": {
-                "added": 1,
-                "removed": 3,
-                "licence_changed": 0,
-                "name_changed": 2,
-                "city_changed": 0,
+                "added": 4,
+                "removed": 5,
+                "licence_changed": 1,
+                "name_changed": 4,
+                "city_changed": 1,
                 "status_changed": 0,
                 "address_changed": 0
               },
               "asset_manager_collective": {
                 "added": 0,
-                "removed": 2,
+                "removed": 3,
                 "licence_changed": 0,
                 "name_changed": 0,
                 "city_changed": 0,
@@ -468,20 +468,20 @@
               }
             },
             "reclassified_by_collection": 0,
-            "comparisons": 10,
-            "days_covered": 11,
+            "comparisons": 22,
+            "days_covered": 24,
             "complete": false
           },
           "warnings": {
-            "appeared": 5,
+            "appeared": 13,
             "appeared_late": 0,
-            "removed": 0,
+            "removed": 1,
             "removed_possible_url_change": 0,
-            "comparisons": 10,
-            "days_covered": 11,
+            "comparisons": 22,
+            "days_covered": 24,
             "complete": false,
-            "added_dated_in_month": 5,
-            "added_as_of": "2026.12.11"
+            "added_dated_in_month": 13,
+            "added_as_of": "2026.12.24"
           },
           "excluded": []
         }

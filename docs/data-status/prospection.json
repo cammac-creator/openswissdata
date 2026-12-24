@@ -1,28 +1,28 @@
 {
-  "generated_on": "2026-12-07",
+  "generated_on": "2026-12-21",
   "source": "https://ckan.opendata.swiss/api/3/action/package_search",
   "run": {
     "pages_read": 55,
     "page_size": 100,
     "max_pages": 55,
-    "start_page": 142,
-    "total_pages": 163,
-    "datasets_read": 5491,
-    "datasets_total_catalog": 16291,
+    "start_page": 106,
+    "total_pages": 162,
+    "datasets_read": 5500,
+    "datasets_total_catalog": 16161,
     "coverage_ratio": 1,
     "partial": false,
     "stopped_reason": "ok"
   },
   "totals": {
-    "candidates": 15254,
-    "excluded": 2271,
+    "candidates": 14644,
+    "excluded": 2270,
     "excluded_by_motif": {
-      "colonne_personne": 337,
+      "colonne_personne": 333,
       "colonne_personne_probable": 6,
-      "licence_absente": 55,
-      "licence_cc_by_sa": 510,
+      "licence_absente": 53,
+      "licence_cc_by_sa": 532,
       "licence_non_ouverte": 372,
-      "personnes_detectees": 991
+      "personnes_detectees": 974
     }
   },
   "candidates": [
@@ -712,7 +712,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-22T00:34:35.394000+00:00",
+      "modified": "2026-12-13T00:34:33.200000+00:00",
       "join_keys": [
         "canton",
         "commune",
@@ -783,6 +783,41 @@
       "hors_specialite": null
     },
     {
+      "id": "cae6f29e-fa42-4a1b-bfbe-a5c1cd0e51c8",
+      "title": "Schulanlagen nach Standort",
+      "publisher": "Canton de Bâle-Campagne",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/cae6f29e-fa42-4a1b-bfbe-a5c1cd0e51c8",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GPX",
+        "JSON",
+        "JSON-LD",
+        "KML",
+        "N3",
+        "OCTET",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "TXT",
+        "XLS",
+        "ZIP"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/CONT",
+      "modified": "2026-11-16T14:13:30.929000+00:00",
+      "join_keys": [
+        "commune",
+        "npa"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
       "id": "59c7be21-2784-44db-96bc-42fc06d824a6",
       "title": "Geteilte Mikromobilität nach Gemeinde und Tag",
       "publisher": "Canton de Bâle-Ville",
@@ -805,7 +840,7 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-22T04:04:00.544000+00:00",
+      "modified": "2026-12-13T04:03:49.944000+00:00",
       "join_keys": [
         "commune",
         "commune (titre)"
@@ -835,7 +870,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-12-05T06:06:37.558000+00:00",
+      "modified": "2026-12-20T06:03:00.389000+00:00",
       "join_keys": [
         "canton",
         "ide"
@@ -870,10 +905,118 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-12-04T06:08:35.477000+00:00",
+      "modified": "2026-12-20T06:08:21.744000+00:00",
       "join_keys": [
         "canton",
         "ide"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "e9e95073-f0ac-4dec-bb51-16eadad260fe",
+      "title": "Verkehrszähldaten",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/e9e95073-f0ac-4dec-bb51-16eadad260fe",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+      "modified": null,
+      "join_keys": [
+        "canton",
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "285889ce-5b0c-45e2-bb1e-dea228c0c601",
+      "title": "Mobil- und Rundfunkantenne",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/285889ce-5b0c-45e2-bb1e-dea228c0c601",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/WEEKLY",
+      "modified": null,
+      "join_keys": [
+        "commune",
+        "npa"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "be3dc269-dbce-42b0-8c31-2267998b1ae3",
+      "title": "Standorte und Perimeter Mobil- und Rundfunkantennen",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/be3dc269-dbce-42b0-8c31-2267998b1ae3",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/WEEKLY",
+      "modified": null,
+      "join_keys": [
+        "commune",
+        "npa"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "f06bda42-522d-44a9-9a11-28ddb567c7ff",
+      "title": "Strahlungsperimeter",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/f06bda42-522d-44a9-9a11-28ddb567c7ff",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/WEEKLY",
+      "modified": null,
+      "join_keys": [
+        "commune",
+        "npa"
       ],
       "a_verifier_ofs": false,
       "a_verifier_personnes": "a_verifier",
@@ -943,36 +1086,6 @@
       "hors_specialite": "clé communale seule"
     },
     {
-      "id": "dcd9e1bf-b9ca-44fc-a6c5-00822428c7dd",
-      "title": "Bilanz der Wohnbevölkerung nach Gemeinde und Quartal (seit 2003)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/dcd9e1bf-b9ca-44fc-a6c5-00822428c7dd",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/QUARTERLY",
-      "modified": "2026-09-15T06:31:53.172000+00:00",
-      "join_keys": [
-        "commune",
-        "commune (titre)"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
       "id": "ec2b76e4-c76a-466b-ae67-fa2e48185757",
       "title": "Bilanz der Wohnbevölkerung nach Gemeinde und Quartal (seit 2003)",
       "publisher": "Canton de Bâle-Campagne",
@@ -990,7 +1103,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/QUARTERLY",
-      "modified": "2026-09-15T06:31:53.172000+00:00",
+      "modified": "2026-12-07T10:39:01.102000+00:00",
       "join_keys": [
         "commune",
         "commune (titre)"
@@ -1093,11 +1206,11 @@
       "hors_specialite": "clé communale seule"
     },
     {
-      "id": "32903b0f-92d3-45a9-9e51-86a8b80c2161",
-      "title": "Durchschnittlicher Quadratmeterpreis von Wohnbauland nach Gemeinde und Jahr (seit 1979)",
+      "id": "3ff259ac-2a4c-4910-a045-721fa7194c0e",
+      "title": "Grundzonen nach Gemeinde und Jahr (seit 2015)",
       "publisher": "Canton de Bâle-Campagne",
       "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/32903b0f-92d3-45a9-9e51-86a8b80c2161",
+      "url": "https://opendata.swiss/dataset/3ff259ac-2a4c-4910-a045-721fa7194c0e",
       "licence": "terms_by",
       "formats": [
         "CSV",
@@ -1110,37 +1223,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-08-03T15:04:26.082000+00:00",
-      "join_keys": [
-        "commune",
-        "commune (titre)"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
-      "id": "38b5030c-f4b5-42d2-a21b-f496d1ae9536",
-      "title": "Finanzausgleich nach Gemeinde und Jahr (seit 2010)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/38b5030c-f4b5-42d2-a21b-f496d1ae9536",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-08-03T08:31:51.099000+00:00",
+      "modified": "2026-12-15T14:10:38.427000+00:00",
       "join_keys": [
         "commune",
         "commune (titre)"
@@ -1171,36 +1254,6 @@
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
       "modified": "2026-08-03T15:04:26.082000+00:00",
-      "join_keys": [
-        "commune",
-        "commune (titre)"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
-      "id": "4fe0c6e1-5235-4e03-884f-8125b7f5ecd6",
-      "title": "Bilanz der Wohnbevölkerung nach Gemeinde und Jahr (seit 1980)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/4fe0c6e1-5235-4e03-884f-8125b7f5ecd6",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-07-21T12:47:08.937000+00:00",
       "join_keys": [
         "commune",
         "commune (titre)"
@@ -1261,36 +1314,6 @@
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
       "modified": "2026-08-04T05:00:58.433000+00:00",
-      "join_keys": [
-        "commune",
-        "commune (titre)"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
-      "id": "9278b149-9565-4f8c-a323-617ce6bd8107",
-      "title": "Steuerfüsse und Steuersätze nach Gemeinde und Jahr (seit 1975)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/9278b149-9565-4f8c-a323-617ce6bd8107",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-07-23T11:56:15.274000+00:00",
       "join_keys": [
         "commune",
         "commune (titre)"
@@ -1423,36 +1446,6 @@
       "hors_specialite": "clé communale seule"
     },
     {
-      "id": "e2a1b018-5a95-4b46-9ad2-3c6aa330c0cf",
-      "title": "Neu erstellte Wohnungen nach Gemeinde und Jahr (seit 1994)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/e2a1b018-5a95-4b46-9ad2-3c6aa330c0cf",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-08-21T08:09:34.475000+00:00",
-      "join_keys": [
-        "commune",
-        "commune (titre)"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
       "id": "e37cd833-e302-41d5-91aa-d9cf88224f92",
       "title": "Registrierte Hunde nach Postleitzahl und verschiedenen Merkmalen seit 2008",
       "publisher": "Canton de Bâle-Ville",
@@ -1470,7 +1463,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-11-22T15:01:57.208000+00:00",
+      "modified": "2026-12-13T15:02:20.958000+00:00",
       "join_keys": [
         "commune",
         "npa (titre)"
@@ -1513,31 +1506,34 @@
       "hors_specialite": "clé communale seule"
     },
     {
-      "id": "2eac52cf-5ab3-48c7-8c5d-bc5276ce4c82",
-      "title": "Defibrillatoren",
-      "publisher": "Canton de Bâle-Ville",
+      "id": "2ca5741d-787e-4fff-ac39-5883928197f8",
+      "title": "Gemeinderatsnachwahlen 2024: Anzahl Sitze, Wahlberechtigte und Wahlzettel nach Gemeinde",
+      "publisher": "Canton de Bâle-Campagne",
       "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/2eac52cf-5ab3-48c7-8c5d-bc5276ce4c82",
+      "url": "https://opendata.swiss/dataset/2ca5741d-787e-4fff-ac39-5883928197f8",
       "licence": "terms_by",
       "formats": [
         "CSV",
-        "GEOJSON",
-        "GPKG",
-        "HTML",
-        "OCTET"
+        "JSON",
+        "JSON-LD",
+        "N3",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
-      "modified": null,
+      "modified": "2026-04-16T06:40:11.152000+00:00",
       "join_keys": [
-        "canton",
-        "npa"
+        "commune",
+        "commune (titre)"
       ],
       "a_verifier_ofs": false,
       "a_verifier_personnes": "a_verifier",
       "deja_collecte": false,
       "status_note": null,
       "csv_inspected": true,
-      "hors_specialite": null
+      "hors_specialite": "clé communale seule"
     },
     {
       "id": "53f20986-ac4d-4b63-9e57-6f263def6307",
@@ -1582,6 +1578,106 @@
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
       "modified": null,
+      "join_keys": [
+        "canton",
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "6e3f47b5-cdef-4c67-b950-cb62d4a20382",
+      "title": "Öffentlich zugängliche Gastwirtschaften nach Betriebsart und Standort",
+      "publisher": "Canton de Bâle-Campagne",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/6e3f47b5-cdef-4c67-b950-cb62d4a20382",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GPX",
+        "JSON",
+        "JSON-LD",
+        "KML",
+        "N3",
+        "OCTET",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "TXT",
+        "XLS",
+        "ZIP"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": "2026-11-16T14:10:05.817000+00:00",
+      "join_keys": [
+        "commune",
+        "npa"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "85534925-6590-448f-b092-8b1f66afc8da",
+      "title": "Gemeinderatswahlen 2024: Anzahl Sitze, Wahlberechtigte und Wahlzettel nach Gemeinde",
+      "publisher": "Canton de Bâle-Campagne",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/85534925-6590-448f-b092-8b1f66afc8da",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "JSON",
+        "JSON-LD",
+        "N3",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "XLS"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": "2026-05-27T14:11:19.345000+00:00",
+      "join_keys": [
+        "commune",
+        "commune (titre)"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": "clé communale seule"
+    },
+    {
+      "id": "90d14852-ff6e-4418-adaf-89a11c04abc2",
+      "title": "NASAK- und KASAK-Sportanlagen in Graubünden",
+      "publisher": "Canton des Grisons",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/90d14852-ff6e-4418-adaf-89a11c04abc2",
+      "licence": "terms_open",
+      "formats": [
+        "CSV",
+        "GPX",
+        "JSON",
+        "JSON-LD",
+        "KML",
+        "N3",
+        "OCTET",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "TXT",
+        "XLS",
+        "ZIP"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": "2025-10-23T08:54:47.634000+00:00",
       "join_keys": [
         "canton",
         "commune"
@@ -1646,7 +1742,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
-      "modified": "2026-11-21T00:01:57.361000+00:00",
+      "modified": "2026-12-12T00:02:08.920000+00:00",
       "join_keys": [
         "npa",
         "tarif"
@@ -1657,6 +1753,36 @@
       "status_note": null,
       "csv_inspected": true,
       "hors_specialite": null
+    },
+    {
+      "id": "c27e357c-6e23-4bb2-b7bf-903fc700dfa7",
+      "title": "Wahlen Gemeindekommissionen 2024: Anzahl Sitze, Wahlberechtigte und Wahlzettel nach Gemeinde",
+      "publisher": "Canton de Bâle-Campagne",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/c27e357c-6e23-4bb2-b7bf-903fc700dfa7",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "JSON",
+        "JSON-LD",
+        "N3",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "XLS"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": "2026-05-27T13:54:41.584000+00:00",
+      "join_keys": [
+        "commune",
+        "commune (titre)"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": "clé communale seule"
     },
     {
       "id": "e1f43c91-3361-469a-bd56-beae6f150c36",
@@ -1711,6 +1837,41 @@
       "modified": "2026-11-13T00:00:00+00:00",
       "join_keys": [
         "canton",
+        "npa"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "f75dfef8-0a4b-4abe-9243-08df44ec0e3d",
+      "title": "Betriebe mit einer Verkaufsbewilligung für Spirituosen nach Standort",
+      "publisher": "Canton de Bâle-Campagne",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/f75dfef8-0a4b-4abe-9243-08df44ec0e3d",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GPX",
+        "JSON",
+        "JSON-LD",
+        "KML",
+        "N3",
+        "OCTET",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "TXT",
+        "XLS",
+        "ZIP"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": "2026-11-16T14:03:48.933000+00:00",
+      "join_keys": [
+        "commune",
         "npa"
       ],
       "a_verifier_ofs": false,
@@ -1918,36 +2079,6 @@
       "hors_specialite": "clé communale seule"
     },
     {
-      "id": "2ca5741d-787e-4fff-ac39-5883928197f8",
-      "title": "Gemeinderatsnachwahlen 2024: Anzahl Sitze, Wahlberechtigte und Wahlzettel nach Gemeinde",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/2ca5741d-787e-4fff-ac39-5883928197f8",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": null,
-      "modified": "2026-04-16T06:40:11.152000+00:00",
-      "join_keys": [
-        "commune",
-        "commune (titre)"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
       "id": "2d0f3fa3-de75-456c-8a51-6ce0090b214f",
       "title": "Gebäude mit Wohnnutzung nach Gemeinde und Eigentümertyp",
       "publisher": "Canton de Zoug",
@@ -2019,7 +2150,7 @@
         "XLS"
       ],
       "frequency": null,
-      "modified": "2026-12-06T11:05:32.517000+00:00",
+      "modified": "2026-12-20T11:05:32.595000+00:00",
       "join_keys": [
         "commune",
         "commune (titre)"
@@ -2162,7 +2293,7 @@
         "XLS"
       ],
       "frequency": null,
-      "modified": "2026-12-06T11:05:28.719000+00:00",
+      "modified": "2026-12-20T11:05:28.846000+00:00",
       "join_keys": [
         "canton",
         "commune"
@@ -2295,76 +2426,6 @@
       "hors_specialite": "clé communale seule"
     },
     {
-      "id": "6846576d-6d74-4856-aaa9-c4cae40e96de",
-      "title": "Betriebe mit einer Verkaufsbewilligung für Spirituosen nach Standort",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/6846576d-6d74-4856-aaa9-c4cae40e96de",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "GPX",
-        "JSON",
-        "JSON-LD",
-        "KML",
-        "N3",
-        "OCTET",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "TXT",
-        "XLS",
-        "ZIP"
-      ],
-      "frequency": null,
-      "modified": "2026-08-17T14:53:34.567000+00:00",
-      "join_keys": [
-        "commune",
-        "npa"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "6e3f47b5-cdef-4c67-b950-cb62d4a20382",
-      "title": "Öffentlich zugängliche Gastwirtschaften nach Betriebsart und Standort",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/6e3f47b5-cdef-4c67-b950-cb62d4a20382",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "GPX",
-        "JSON",
-        "JSON-LD",
-        "KML",
-        "N3",
-        "OCTET",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "TXT",
-        "XLS",
-        "ZIP"
-      ],
-      "frequency": null,
-      "modified": "2026-11-16T14:10:05.817000+00:00",
-      "join_keys": [
-        "commune",
-        "npa"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
       "id": "76e068e5-b4cc-4032-81ca-553f72c7ebe7",
       "title": "Ortschaftenverzeichnis Kanton Thurgau 2022",
       "publisher": "Canton de Thurgovie",
@@ -2485,36 +2546,6 @@
       "hors_specialite": null
     },
     {
-      "id": "85534925-6590-448f-b092-8b1f66afc8da",
-      "title": "Gemeinderatswahlen 2024: Anzahl Sitze, Wahlberechtigte und Wahlzettel nach Gemeinde",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/85534925-6590-448f-b092-8b1f66afc8da",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": null,
-      "modified": "2026-05-27T14:11:19.345000+00:00",
-      "join_keys": [
-        "commune",
-        "commune (titre)"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
       "id": "86730346-d77f-4b54-8756-53d2fc4b147b",
       "title": "Eidgenössische und kantonale Wahlen: Listenergebnisse nach Gemeinde (seit 2003)",
       "publisher": "Canton de Bâle-Campagne",
@@ -2532,7 +2563,7 @@
         "XLS"
       ],
       "frequency": null,
-      "modified": "2026-12-06T11:05:42.828000+00:00",
+      "modified": "2026-12-20T11:05:42.901000+00:00",
       "join_keys": [
         "commune",
         "commune (titre)"
@@ -2567,7 +2598,7 @@
         "ZIP"
       ],
       "frequency": null,
-      "modified": "2026-11-22T21:01:16.113000+00:00",
+      "modified": "2026-12-13T21:01:57.368000+00:00",
       "join_keys": [
         "commune",
         "npa"
@@ -2602,41 +2633,6 @@
       "status_note": null,
       "csv_inspected": true,
       "hors_specialite": "clé communale seule"
-    },
-    {
-      "id": "90d14852-ff6e-4418-adaf-89a11c04abc2",
-      "title": "NASAK- und KASAK-Sportanlagen in Graubünden",
-      "publisher": "Canton des Grisons",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/90d14852-ff6e-4418-adaf-89a11c04abc2",
-      "licence": "terms_open",
-      "formats": [
-        "CSV",
-        "GPX",
-        "JSON",
-        "JSON-LD",
-        "KML",
-        "N3",
-        "OCTET",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "TXT",
-        "XLS",
-        "ZIP"
-      ],
-      "frequency": null,
-      "modified": "2025-10-23T08:54:47.634000+00:00",
-      "join_keys": [
-        "canton",
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
     },
     {
       "id": "95678153-5d9e-41a5-bf3e-ed4de45f9d73",
@@ -2740,41 +2736,6 @@
       "hors_specialite": "clé communale seule"
     },
     {
-      "id": "a3acaf80-12d2-4292-9772-c6b167f228f9",
-      "title": "Öffentlich zugängliche Gastwirtschaften nach Betriebsart und Standort",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/a3acaf80-12d2-4292-9772-c6b167f228f9",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "GPX",
-        "JSON",
-        "JSON-LD",
-        "KML",
-        "N3",
-        "OCTET",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "TXT",
-        "XLS",
-        "ZIP"
-      ],
-      "frequency": null,
-      "modified": "2026-08-17T15:11:27.621000+00:00",
-      "join_keys": [
-        "commune",
-        "npa"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
       "id": "a432c7a2-e58c-4fc9-9734-29bf38dbd856",
       "title": "Eidgenössische und kantonale Wahlen: Herkunft der Listenstimmen nach Gemeinde (seit 2003)",
       "publisher": "Canton de Bâle-Campagne",
@@ -2792,7 +2753,7 @@
         "XLS"
       ],
       "frequency": null,
-      "modified": "2026-12-06T11:06:40.041000+00:00",
+      "modified": "2026-12-20T11:06:32.503000+00:00",
       "join_keys": [
         "commune",
         "commune (titre)"
@@ -2893,7 +2854,7 @@
         "CSV"
       ],
       "frequency": null,
-      "modified": "2026-07-09T08:33:53.084003+02:00",
+      "modified": "2026-12-10T16:50:36.518402+01:00",
       "join_keys": [
         "commune",
         "commune (titre)"
@@ -2981,71 +2942,6 @@
       "join_keys": [
         "commune",
         "npa (titre)"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
-      "id": "c27e357c-6e23-4bb2-b7bf-903fc700dfa7",
-      "title": "Wahlen Gemeindekommissionen 2024: Anzahl Sitze, Wahlberechtigte und Wahlzettel nach Gemeinde",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/c27e357c-6e23-4bb2-b7bf-903fc700dfa7",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": null,
-      "modified": "2026-05-27T13:54:41.584000+00:00",
-      "join_keys": [
-        "commune",
-        "commune (titre)"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
-      "id": "cae6f29e-fa42-4a1b-bfbe-a5c1cd0e51c8",
-      "title": "Schulanlagen nach Standort",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/cae6f29e-fa42-4a1b-bfbe-a5c1cd0e51c8",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "GPX",
-        "JSON",
-        "JSON-LD",
-        "KML",
-        "N3",
-        "OCTET",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "TXT",
-        "XLS",
-        "ZIP"
-      ],
-      "frequency": null,
-      "modified": "2026-11-16T14:13:30.929000+00:00",
-      "join_keys": [
-        "commune",
-        "npa"
       ],
       "a_verifier_ofs": false,
       "a_verifier_personnes": "a_verifier",
@@ -3185,41 +3081,6 @@
       "status_note": null,
       "csv_inspected": true,
       "hors_specialite": "clé communale seule"
-    },
-    {
-      "id": "f75dfef8-0a4b-4abe-9243-08df44ec0e3d",
-      "title": "Betriebe mit einer Verkaufsbewilligung für Spirituosen nach Standort",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/f75dfef8-0a4b-4abe-9243-08df44ec0e3d",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "GPX",
-        "JSON",
-        "JSON-LD",
-        "KML",
-        "N3",
-        "OCTET",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "TXT",
-        "XLS",
-        "ZIP"
-      ],
-      "frequency": null,
-      "modified": "2026-11-16T14:03:48.933000+00:00",
-      "join_keys": [
-        "commune",
-        "npa"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
     },
     {
       "id": "f9f1bf42-e490-41bc-b5b6-aad0caaca66f",
@@ -3520,7 +3381,7 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-29T12:01:19.385000+00:00",
+      "modified": "2026-12-19T12:01:54.982000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -3614,32 +3475,6 @@
       "hors_specialite": null
     },
     {
-      "id": "5bf0b312-a365-41f5-b12a-6b624cb3db59",
-      "title": "Selbstrecht: laufende Änderung",
-      "publisher": "Canton de Bâle-Ville",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/5bf0b312-a365-41f5-b12a-6b624cb3db59",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "GEOJSON",
-        "GPKG",
-        "HTML",
-        "OCTET"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": null,
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
       "id": "66e08522-428c-41ea-a9bf-282b975275c2",
       "title": "Kantonales Gebäude- und Wohnungsregister (kGWR): Wohnungen",
       "publisher": "Canton de Bâle-Campagne",
@@ -3657,7 +3492,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-12-06T02:04:40.366000+00:00",
+      "modified": "2026-12-20T02:05:19.138000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -3739,9 +3574,35 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-20T17:01:32.295000+00:00",
+      "modified": "2026-12-11T17:01:43.042000+00:00",
       "join_keys": [
         "npa"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "8e444c77-d45d-42a1-8507-5156727eb205",
+      "title": "Sektion",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/8e444c77-d45d-42a1-8507-5156727eb205",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+      "modified": null,
+      "join_keys": [
+        "commune"
       ],
       "a_verifier_ofs": false,
       "a_verifier_personnes": "a_verifier",
@@ -3773,7 +3634,7 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-12-06T02:04:11.942000+00:00",
+      "modified": "2026-12-20T02:04:53.367000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -3828,7 +3689,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-22T04:04:39.684000+00:00",
+      "modified": "2026-12-13T04:04:27.648000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -3845,6 +3706,32 @@
       "publisher": "Canton de Bâle-Ville",
       "editor_level": "canton",
       "url": "https://opendata.swiss/dataset/9e93073e-2f50-44c2-a951-f2747c271a22",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+      "modified": null,
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "9f32900f-433c-454c-98ab-73e7a30a4943",
+      "title": "Selbstrecht",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/9f32900f-433c-454c-98ab-73e7a30a4943",
       "licence": "terms_by",
       "formats": [
         "CSV",
@@ -3883,7 +3770,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-22T04:04:25.770000+00:00",
+      "modified": "2026-12-13T04:04:11.778000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -3917,7 +3804,59 @@
         "ZIP"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-11-29T12:01:14.889000+00:00",
+      "modified": "2026-12-19T12:01:44.064000+00:00",
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "dd1ff360-d111-43e4-9064-51258d366fc1",
+      "title": "Gemeindegrenze",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/dd1ff360-d111-43e4-9064-51258d366fc1",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+      "modified": null,
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "f05a15ba-f1dc-4315-9360-adcd104c4d16",
+      "title": "Servitutkennzeichen",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/f05a15ba-f1dc-4315-9360-adcd104c4d16",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+      "modified": null,
       "join_keys": [
         "commune"
       ],
@@ -3946,7 +3885,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/DAILY",
-      "modified": "2026-12-05T06:06:49.517000+00:00",
+      "modified": "2026-12-20T06:03:10.380000+00:00",
       "join_keys": [
         "ide"
       ],
@@ -4094,7 +4033,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/QUARTERLY",
-      "modified": "2026-09-15T06:30:18.105000+00:00",
+      "modified": "2026-12-07T10:37:48.471000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -4133,35 +4072,6 @@
       "status_note": null,
       "csv_inspected": true,
       "hors_specialite": null
-    },
-    {
-      "id": "f2f5edd8-ae58-4ef8-b15c-046a595905a5",
-      "title": "Wohnbevölkerung nach Nationalität, Konfession, Gemeinde und Quartal (seit 2003)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/f2f5edd8-ae58-4ef8-b15c-046a595905a5",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/QUARTERLY",
-      "modified": "2026-09-15T06:30:18.105000+00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
     },
     {
       "id": "083298f6-b643-45ab-8767-722b6ab57b04",
@@ -4314,35 +4224,6 @@
       "hors_specialite": null
     },
     {
-      "id": "1fc17971-81f7-46bb-9184-dc1e51ab6f04",
-      "title": "Gemeindefinanzen nach Rechnungsteil, Funktion, Kontenart und Jahr (seit 2015)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/1fc17971-81f7-46bb-9184-dc1e51ab6f04",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-10-05T09:50:56.052000+00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
       "id": "2c49c90d-4eab-43b6-b7d6-aaa8de6f43c6",
       "title": "Lebendgeborene seit 1901",
       "publisher": "Canton de Bâle-Ville",
@@ -4399,35 +4280,6 @@
       "status_note": null,
       "csv_inspected": true,
       "hors_specialite": null
-    },
-    {
-      "id": "335993cf-cb82-4e04-97ff-8129d7dd7b65",
-      "title": "Leerwohnungsziffer nach Zimmerzahl, Gemeinde und Jahr (seit 2002)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/335993cf-cb82-4e04-97ff-8129d7dd7b65",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-09-04T12:08:08.030000+00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
     },
     {
       "id": "3431fde0-d5f2-4c6f-ba74-07e3abc6d9f4",
@@ -4824,7 +4676,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-11-22T15:01:24.229000+00:00",
+      "modified": "2026-12-13T15:02:04.714000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -4883,35 +4735,6 @@
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
       "modified": "2026-05-20T14:10:15.359000+00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
-      "id": "73da6448-7046-4afc-b058-d68b4a374514",
-      "title": "Leerwohnungsbestand nach Zimmerzahl, Gemeinde und Jahr (seit 2002)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/73da6448-7046-4afc-b058-d68b4a374514",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-09-04T12:07:25.539000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -5056,7 +4879,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-11-30T12:22:17.984000+00:00",
+      "modified": "2026-12-15T09:39:22.089000+00:00",
       "join_keys": [
         "canton"
       ],
@@ -5387,35 +5210,6 @@
       "hors_specialite": "clé communale seule"
     },
     {
-      "id": "d12dab98-beec-4536-a2d5-618df0587b71",
-      "title": "Wohnbevölkerung nach Geschlecht, Alter, Gemeinde und Jahr (seit 2003)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/d12dab98-beec-4536-a2d5-618df0587b71",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-08-03T15:26:07.559000+00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
       "id": "dd72537e-f547-4744-b759-d73b93da0f5d",
       "title": "Leerwohnungsziffer nach Zimmerzahl, Gemeinde und Jahr (seit 2002)",
       "publisher": "Canton de Bâle-Campagne",
@@ -5474,35 +5268,6 @@
       "hors_specialite": null
     },
     {
-      "id": "e1938b42-0d12-4ba4-90c2-e09172c0e9d6",
-      "title": "Wohnungsbestand nach Zimmerzahl, Gemeinde und Jahr (seit 1994)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/e1938b42-0d12-4ba4-90c2-e09172c0e9d6",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-08-21T08:08:07.222000+00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
       "id": "e4c00173-0494-4c57-b72e-0dd2d2c7358a",
       "title": "Wohnungen nach Zimmerzahl und Politischer Gemeinde (Bestand)",
       "publisher": "Canton de Thurgovie",
@@ -5530,64 +5295,6 @@
       "status_note": null,
       "csv_inspected": true,
       "hors_specialite": "clé communale seule"
-    },
-    {
-      "id": "e5715a8a-3650-4e3a-90eb-3f0e59cf7603",
-      "title": "Überbauungsstand nach Zone, Erschliessung, Gemeinde und Jahr (seit 2016)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/e5715a8a-3650-4e3a-90eb-3f0e59cf7603",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-09-23T09:09:48.151000+00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
-    },
-    {
-      "id": "e6e9fd87-fcfa-4a64-9d2c-b1ae20a4773a",
-      "title": "Baugesuche und Baubewilligungen nach Gebäudeart, Gemeinde und Jahr (1991/1992 - 2024)",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/e6e9fd87-fcfa-4a64-9d2c-b1ae20a4773a",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
-      ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-07-21T08:09:14.886000+00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
     },
     {
       "id": "eb26b21f-9aa0-4ffd-856e-83807385dcdd",
@@ -5712,7 +5419,7 @@
     },
     {
       "id": "fe36b1ca-ea42-4ec1-ae80-a0463d4f2b02",
-      "title": "Gemeindefinanzen nach Rechnungsteil, Funktion, Kontenart und Jahr (seit 2015)",
+      "title": "Jahresrechnungen der Einwohnergemeinden (seit 2015)",
       "publisher": "Canton de Bâle-Campagne",
       "editor_level": "canton",
       "url": "https://opendata.swiss/dataset/fe36b1ca-ea42-4ec1-ae80-a0463d4f2b02",
@@ -5728,7 +5435,7 @@
         "XLS"
       ],
       "frequency": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
-      "modified": "2026-11-19T12:24:02.163000+00:00",
+      "modified": "2026-12-16T08:32:55.921000+00:00",
       "join_keys": [
         "commune"
       ],
@@ -5774,6 +5481,40 @@
       "hors_specialite": null
     },
     {
+      "id": "17a240a8-a20d-47d0-a0ce-6b5713e026e5",
+      "title": "Systemrelevante Infrastrukturen in Graubünden",
+      "publisher": "Canton des Grisons",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/17a240a8-a20d-47d0-a0ce-6b5713e026e5",
+      "licence": "terms_open",
+      "formats": [
+        "CSV",
+        "GPX",
+        "JSON",
+        "JSON-LD",
+        "KML",
+        "N3",
+        "OCTET",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "TXT",
+        "XLS",
+        "ZIP"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": "2025-12-02T14:08:28.948000+00:00",
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
       "id": "2876bf98-782d-40c2-8ec7-fe8b88458d82",
       "title": "Gewässerschutzkarte: Gewässerschutzbereiche",
       "publisher": "Canton de Bâle-Ville",
@@ -5806,6 +5547,40 @@
       "status_note": null,
       "csv_inspected": true,
       "hors_specialite": null
+    },
+    {
+      "id": "2dfa8324-d377-423e-a8fc-56f86c41d312",
+      "title": "Historische Gebäude: Firstständerbauten nach Haustyp und Gemeinde",
+      "publisher": "Canton de Bâle-Campagne",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/2dfa8324-d377-423e-a8fc-56f86c41d312",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GPX",
+        "JSON",
+        "JSON-LD",
+        "KML",
+        "N3",
+        "OCTET",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "TXT",
+        "XLS",
+        "ZIP"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": "2026-11-23T13:57:39.795000+00:00",
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": "clé communale seule"
     },
     {
       "id": "2ef9033e-c611-4bd8-8811-2beeba9ad295",
@@ -5873,6 +5648,32 @@
       "publisher": "Canton de Bâle-Ville",
       "editor_level": "canton",
       "url": "https://opendata.swiss/dataset/4cd627fc-b37f-4dd4-bffd-d7389c02058e",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": null,
+      "join_keys": [
+        "canton"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "54638b89-70a8-4df1-8c0d-2b3a7f078809",
+      "title": "Kinder- und Jugendangebote",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/54638b89-70a8-4df1-8c0d-2b3a7f078809",
       "licence": "terms_by",
       "formats": [
         "CSV",
@@ -6047,6 +5848,32 @@
       "hors_specialite": null
     },
     {
+      "id": "80b7a180-a2a7-445e-ad9c-e49ab6ef2e42",
+      "title": "Grundwasserschutzzone: laufende Änderungen",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/80b7a180-a2a7-445e-ad9c-e49ab6ef2e42",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": null,
+      "join_keys": [
+        "canton"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
       "id": "86b6f16f-996e-48f6-b628-7b82e3521ec6",
       "title": "Abstimmungen Details",
       "publisher": "Canton de Bâle-Ville",
@@ -6136,6 +5963,66 @@
       "hors_specialite": null
     },
     {
+      "id": "9848da94-4a8e-430c-9be2-0508b8967964",
+      "title": "Gemeindekennzahlen",
+      "publisher": "Canton de Bâle-Campagne",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/9848da94-4a8e-430c-9be2-0508b8967964",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GPX",
+        "JSON",
+        "JSON-LD",
+        "KML",
+        "N3",
+        "OCTET",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "TXT",
+        "XLS",
+        "ZIP"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": "2026-09-23T07:51:41.204000+00:00",
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "a4a652f7-e6ed-4e20-a2e8-c9b81fab90da",
+      "title": "Archäologische Zonen",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/a4a652f7-e6ed-4e20-a2e8-c9b81fab90da",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": null,
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
       "id": "b1b7b691-a1e5-4004-8372-6e30d6062539",
       "title": "Résultats de la votation populaire du 10 juin 2018 à Genève",
       "publisher": "Administration cantonale Genève",
@@ -6175,6 +6062,32 @@
       "modified": null,
       "join_keys": [
         "npa"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "e4cd3dce-b556-49ee-830d-869ee0f24e9a",
+      "title": "Archäologischer Zonenplan",
+      "publisher": "Canton de Bâle-Ville",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/e4cd3dce-b556-49ee-830d-869ee0f24e9a",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
+      ],
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/IRREG",
+      "modified": null,
+      "join_keys": [
+        "commune"
       ],
       "a_verifier_ofs": false,
       "a_verifier_personnes": "a_verifier",
@@ -6261,40 +6174,37 @@
       "hors_specialite": null
     },
     {
-      "id": "88ce7a47-bec2-451d-8477-f43c1e8e4534",
-      "title": "Wohngebäude nach Energieträger der Heizung, Bauperiode, Gemeinde und Jahr (seit 2022)",
-      "publisher": "Canton de Bâle-Campagne",
+      "id": "90dc53f9-ed0b-4491-9811-6af422e512b6",
+      "title": "Gewässerschutzkarten",
+      "publisher": "Canton de Bâle-Ville",
       "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/88ce7a47-bec2-451d-8477-f43c1e8e4534",
+      "url": "https://opendata.swiss/dataset/90dc53f9-ed0b-4491-9811-6af422e512b6",
       "licence": "terms_by",
       "formats": [
         "CSV",
-        "JSON",
-        "JSON-LD",
-        "N3",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "XLS"
+        "GEOJSON",
+        "GPKG",
+        "HTML",
+        "OCTET"
       ],
-      "frequency": "http://publications.europa.eu/resource/authority/frequency/BIDECENNIAL",
-      "modified": "2026-08-03T15:22:41.270000+00:00",
+      "frequency": "http://publications.europa.eu/resource/authority/frequency/UNKNOWN",
+      "modified": null,
       "join_keys": [
-        "commune"
+        "canton"
       ],
       "a_verifier_ofs": false,
       "a_verifier_personnes": "a_verifier",
       "deja_collecte": false,
       "status_note": null,
       "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
+      "hors_specialite": null
     },
     {
-      "id": "90dc53f9-ed0b-4491-9811-6af422e512b6",
-      "title": "Gewässerschutzkarten",
+      "id": "badb5b12-aca8-42e8-baec-27913fe78973",
+      "title": "Amtliche Vermessung Kilometereinteilung",
       "publisher": "Canton de Bâle-Ville",
       "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/90dc53f9-ed0b-4491-9811-6af422e512b6",
+      "url": "https://opendata.swiss/dataset/badb5b12-aca8-42e8-baec-27913fe78973",
       "licence": "terms_by",
       "formats": [
         "CSV",
@@ -6864,40 +6774,6 @@
       "hors_specialite": null
     },
     {
-      "id": "17a240a8-a20d-47d0-a0ce-6b5713e026e5",
-      "title": "Systemrelevante Infrastrukturen in Graubünden",
-      "publisher": "Canton des Grisons",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/17a240a8-a20d-47d0-a0ce-6b5713e026e5",
-      "licence": "terms_open",
-      "formats": [
-        "CSV",
-        "GPX",
-        "JSON",
-        "JSON-LD",
-        "KML",
-        "N3",
-        "OCTET",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "TXT",
-        "XLS",
-        "ZIP"
-      ],
-      "frequency": null,
-      "modified": "2025-12-02T14:08:28.948000+00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
       "id": "17bfa6b6-2954-4d41-9a09-8beb7e0ac98a",
       "title": "Geb.Vol. Landwirtschaft: Anteil [%]",
       "publisher": "Amt für Statistik und Daten Kanton Zürich",
@@ -7231,28 +7107,6 @@
       "hors_specialite": null
     },
     {
-      "id": "259375d0-8b22-4bf2-a094-31598e9f1dd5",
-      "title": "Entwicklung der Bildungsabschlüsse an Mittelschulen im Kanton Zürich ab 2000",
-      "publisher": "Bildungsstatistik Kanton Zürich",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/259375d0-8b22-4bf2-a094-31598e9f1dd5",
-      "licence": "terms_by",
-      "formats": [
-        "CSV"
-      ],
-      "frequency": null,
-      "modified": "2026-03-12T17:15:23.129123+01:00",
-      "join_keys": [
-        "canton"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": null
-    },
-    {
       "id": "25b465be-0795-41e8-81ef-6e0b7fc3690b",
       "title": "Gemeinderechnungen 2022",
       "publisher": "Canton de Thurgovie",
@@ -7450,40 +7304,6 @@
       "status_note": null,
       "csv_inspected": true,
       "hors_specialite": null
-    },
-    {
-      "id": "2dfa8324-d377-423e-a8fc-56f86c41d312",
-      "title": "Historische Gebäude: Firstständerbauten nach Haustyp und Gemeinde",
-      "publisher": "Canton de Bâle-Campagne",
-      "editor_level": "canton",
-      "url": "https://opendata.swiss/dataset/2dfa8324-d377-423e-a8fc-56f86c41d312",
-      "licence": "terms_by",
-      "formats": [
-        "CSV",
-        "GPX",
-        "JSON",
-        "JSON-LD",
-        "KML",
-        "N3",
-        "OCTET",
-        "PARQUET",
-        "RDF TURTLE",
-        "RDF XML",
-        "TXT",
-        "XLS",
-        "ZIP"
-      ],
-      "frequency": null,
-      "modified": "2026-11-23T13:57:39.795000+00:00",
-      "join_keys": [
-        "commune"
-      ],
-      "a_verifier_ofs": false,
-      "a_verifier_personnes": "a_verifier",
-      "deja_collecte": false,
-      "status_note": null,
-      "csv_inspected": true,
-      "hors_specialite": "clé communale seule"
     },
     {
       "id": "301cdc83-0ed9-483d-87c6-c5d8bfb57f09",
@@ -8165,6 +7985,139 @@
       "modified": "2022-10-28T00:00:00+02:00",
       "join_keys": [
         "npa"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "57364cd5-a588-4f5b-bf49-97a73ad5fe81",
+      "title": "Hinweisinventar Bauten Kanton Thurgau (Stand 2019)",
+      "publisher": "Canton de Thurgovie",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/57364cd5-a588-4f5b-bf49-97a73ad5fe81",
+      "licence": "public_domain",
+      "formats": [
+        "CSV",
+        "JSON",
+        "JSON-LD",
+        "N3",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "XLS"
+      ],
+      "frequency": null,
+      "modified": "2026-04-23T12:58:58.751000+00:00",
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "589b5202-c355-400a-a43b-e5428328711e",
+      "title": "Gebäudestatistik ab 2010 nach Politischen Gemeinden",
+      "publisher": "Canton de Thurgovie",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/589b5202-c355-400a-a43b-e5428328711e",
+      "licence": "attribution",
+      "formats": [
+        "CSV",
+        "JSON",
+        "JSON-LD",
+        "N3",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "XLS"
+      ],
+      "frequency": null,
+      "modified": "2026-08-28T16:58:38+00:00",
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": "clé communale seule"
+    },
+    {
+      "id": "5d990373-6602-49de-bdc9-528d24b9e1cf",
+      "title": "Fiskalerträge pro Einwohnergemeinde",
+      "publisher": "Canton de Zoug",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/5d990373-6602-49de-bdc9-528d24b9e1cf",
+      "licence": "terms_by",
+      "formats": [
+        "CSV",
+        "JSON"
+      ],
+      "frequency": null,
+      "modified": "2026-03-18T00:00:00",
+      "join_keys": [
+        "commune"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "691948b3-46ea-4421-9993-651713ff896e",
+      "title": "Nationalratswahlen Kanton Thurgau: Mandatsverteilung nach Geschlecht auf Ebene Kanton",
+      "publisher": "Canton de Thurgovie",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/691948b3-46ea-4421-9993-651713ff896e",
+      "licence": "public_domain",
+      "formats": [
+        "CSV",
+        "JSON",
+        "JSON-LD",
+        "N3",
+        "PARQUET",
+        "RDF TURTLE",
+        "RDF XML",
+        "XLS"
+      ],
+      "frequency": null,
+      "modified": "2026-04-23T13:03:40.583000+00:00",
+      "join_keys": [
+        "canton"
+      ],
+      "a_verifier_ofs": false,
+      "a_verifier_personnes": "a_verifier",
+      "deja_collecte": false,
+      "status_note": null,
+      "csv_inspected": true,
+      "hors_specialite": null
+    },
+    {
+      "id": "726f4325-e456-4638-993d-171f61128cc3",
+      "title": "Entwicklung der Bodennutzung",
+      "publisher": "Canton de Zoug",
+      "editor_level": "canton",
+      "url": "https://opendata.swiss/dataset/726f4325-e456-4638-993d-171f61128cc3",
+      "licence": "terms_open",
+      "formats": [
+        "CSV",
+        "JSON"
+      ],
+      "frequency": null,
+      "modified": "2026-09-25T00:00:00",
+      "join_keys": [
+        "commune"
       ],
       "a_verifier_ofs": false,
       "a_verifier_personnes": "a_verifier",

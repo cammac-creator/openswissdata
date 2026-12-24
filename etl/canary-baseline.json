@@ -15,19 +15,19 @@
     "size": 10751230
   },
   "tares.duty_rates_31_63": {
-    "hash": "0776652b3ed369473109256365ca5fc91ac69382db4e262c5d2035beba1500c4",
-    "checked_at": "2026-09-28T18:10:29.016Z",
-    "size": 7996490
+    "hash": "578e3949e1bae01eae7dd0d7133cda32273045b668ac2c2d194eab2906a0ab72",
+    "checked_at": "2026-12-24T10:40:00.000Z",
+    "size": 8194081
   },
   "tares.duty_rates_64_83": {
-    "hash": "e9f4f8a744d4ba33ecba9b21cb3b6ebaee78f11836939e94cd03c74a4288109e",
-    "checked_at": "2026-09-28T18:10:29.016Z",
-    "size": 3975835
+    "hash": "e63b91971d435afe562761400ba762816b9efdccd3a5aec523edce748d0b138d",
+    "checked_at": "2026-12-24T10:40:00.000Z",
+    "size": 4071078
   },
   "tares.duty_rates_84_97": {
-    "hash": "b9aad385d70a45bbe8461c53a9475549d2e4691a88507b2f416dafc7e247a3e3",
-    "checked_at": "2026-09-28T18:10:29.016Z",
-    "size": 7017228
+    "hash": "50a657e3ad07f037c5504b7061dc568b9603e997859beb8b57c3dfbd5b2f0518",
+    "checked_at": "2026-12-24T10:40:00.000Z",
+    "size": 7187337
   },
   "tares.customs_facilities": {
     "hash": "142b9d996c0facb0748f51e47fea9b646750f85a6d424c70eb8aa72e5aa54bc3",
