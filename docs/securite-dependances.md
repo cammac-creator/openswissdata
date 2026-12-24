@@ -17,6 +17,15 @@ Contrôle hebdomadaire rouge le 07.12 sur l'application seulement (passage 47906
 - Lockfile seulement : `minimatch` 11.0.9 → 11.0.11 (GHSA-3924-r96c-gp9w, avis bas ; sous `glob` 14 contraint le 19.11), avec son `brace-expansion` imbriqué 5.0.13 → 5.1.4 ; `tar-fs` 2.1.4 → 2.1.6 (recalcul, dans sa plage `^2.0.0`) ; retrait des dépendances de tar 7 (`minizlib`, `yallist`, `@isaacs/fs-minipass`, `chownr` imbriqué), sans autre utilisateur.
 - Preuves : sous Node 22.23.4 et npm 10.9.9, `npm ci` racine et `web/`, typage 0, suite complète 266 fichiers, `npm audit --audit-level=low` à 0 avis. Sur macOS, l'installation d'onnxruntime-node sort avant tout appel à tar : elle ne prouve que le chargement du module.
 
+## Mise à jour du 24.12.2026
+
+Contrôles d'intégration rouges sur les deux kits (`npm audit --audit-level=low`) : deux avis parus depuis le dernier passage vert du 11.12, levés dans `sdks/mcp-server` et `sdks/sdk-ts`, zéro restant sur ces deux graphes.
+- Les deux kits : `vite` 8.3.5 → 8.4.6 (GHSA-p4f5-76q4-ffq7, critique, serveur de développement exposé au réseau), dépendance de développement de Vitest ; suivent `rolldown`, `postcss` et `source-map-js`, sans version majeure.
+- `sdks/mcp-server` : `hono` 4.13.18 → 4.13.28 (GHSA-fchq-xxfc-3c5m, faible, adaptateurs AWS Lambda non utilisés ici), sous `@modelcontextprotocol/sdk`.
+- Lockfiles seulement, par `npm audit fix` : aucune déclaration changée, aucune nouvelle version de paquet publiée (le lockfile n'entre pas dans l'archive publiée).
+- Non traités ici : les avis de l'application et du site (`domutils`, `semver`, `hono`, `vite`, `css-what`, `postcss-selector-parser`), relevés par le contrôle hebdomadaire ; leur correction redéploie le service et demande la suite complète.
+- Preuves : sous Node 22.23.4, `npm ci`, typage, tests (12 et 22), construction, contenu du paquet verts et `npm audit --audit-level=low` à 0 avis pour chacun.
+
 ## Mise à jour du 04.12.2026
 
 Contrôle de la PR #151 rouge sur `sdks/mcp-server` (`npm audit --audit-level=low`) : un avis critique paru depuis le dernier passage vert du 26.11, levé, zéro restant sur ce graphe.
