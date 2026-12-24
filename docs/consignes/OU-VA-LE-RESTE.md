@@ -1,6 +1,6 @@
 # OpenSwissData : où est passé chaque morceau des anciennes consignes
 
-Réécriture du 19.12.2026 (passage de tous les projets en « carte », choix de Claude-Alain du même jour, 20 h 33 : « On change pour tout les projets et pas seulement ces 2 »). Ancien fichier gardé tel quel : `docs/consignes/AGENTS-avant-20261219.md` (18 700 o, 101 lignes). Nouvelle carte : `AGENTS.md` (11 970 o, 86 lignes). Les sept règles par chemin `.claude/rules/*.md`, les agents `.claude/agents/`, la garde `.claude/hooks/` et `garde-fous.json` ne sont pas touchés (consigne du chantier, et F7). Faite sur la branche `claude/carte-20261219`, non fusionnée : la fusion sur main est RELU (relecteur) et revient au chef d'orchestre.
+Réécriture du 19.12.2026 (passage de tous les projets en « carte », choix de Claude-Alain du même jour, 20 h 33 : « On change pour tout les projets et pas seulement ces 2 »). Ancien fichier gardé : `docs/consignes/AGENTS-avant-20261219.md` (101 lignes), à un détail près : les numéros d'avant la réécriture de l'historique y sont masqués. Nouvelle carte : `AGENTS.md` (12 057 o, 86 lignes). Les sept règles par chemin `.claude/rules/*.md`, les agents `.claude/agents/`, la garde `.claude/hooks/` et `garde-fous.json` ne sont pas touchés (consigne du chantier, et F7). Faite sur la branche `claude/carte-20261219`, non fusionnée : la fusion sur main est RELU (relecteur) et revient au chef d'orchestre.
 
 « A:n » = ligne de l'ancien fichier ; « carte » = section du nouveau.
 
@@ -25,7 +25,7 @@ Réécriture du 19.12.2026 (passage de tous les projets en « carte », choix de
 | O37 : conditions FOSC avant le 14.01.2027 (F8) | carte, « Limites propres » |
 | Oublis sur les réglages locaux | hors de cette modification, section 4 |
 
-Texte que le code cite et que la carte garde : le titre « Carte des actions » et ses deux listes (`.claude/agents/relecteur.md:20`) ; F3 (`.railway/railway.ts:5`) ; le retrait du lot le 25.09 (`etl/shared/sources/products.ts:35`) ; « aucune donnée OFS tant que la clarification écrite n'a pas abouti » (`scripts/sync-datasets.ts:129`, `scripts/prospect-sources.ts:26,345`) ; `docs/internal/` ignoré par Git (`scripts/prospect-sources.ts:85`) ; les simulations (`README.md:85`). Aucun essai du dépôt ne lit `AGENTS.md` (`grep -rln AGENTS tests/` : rien) ; aucun outil ne lit les marqueurs `charte:osd.*` (grep sur `scripts/`, `tests/`, `.github/` et `~/.collaboration-agents/projets/openswissdata/outils/` : rien). Ils sont retirés.
+Texte que le code cite et que la carte garde : le titre « Carte des actions » et ses deux listes (`.claude/agents/relecteur.md:20`) ; F3 (`.railway/railway.ts:5`) ; le retrait de la voie STATENT du lot le 25.09 (`etl/shared/sources/products.ts:35`) ; « aucune donnée OFS tant que la clarification écrite n'a pas abouti » (`scripts/sync-datasets.ts:129`, `scripts/prospect-sources.ts:26,345`) ; `docs/internal/` ignoré par Git (`scripts/prospect-sources.ts:85`) ; les simulations (`README.md:85`). Aucun essai du dépôt ne lit `AGENTS.md` (`grep -rln AGENTS tests/` : rien) ; aucun outil ne lit les marqueurs `charte:osd.*` (grep sur `scripts/`, `tests/`, `.github/` et `~/.collaboration-agents/projets/openswissdata/outils/` : rien). Ils sont retirés.
 
 ## 2. Chaque bloc de l'ancien fichier
 
@@ -53,7 +53,7 @@ Texte que le code cite et que la carte garde : le titre « Carte des actions » 
 | 71-77 | Pile et conventions | carte, « Pile », en trois lignes ; la langue est au noyau |
 | 79 | « Sections gardées telles quelles » | supprimé (titre vide, trace de la migration du 02.10) |
 | 81-83 | Souscriptions fermées ; héros mobile | carte, « Limites propres » et « Pièges » |
-| 85-88 | Promesses publiques, droits des sources, STATENT | carte, « Limites propres » (panne de l'accueil, ventes, STATENT) ; la liste des outils anonymes se lit dans `src/mcp/tools/` et `.claude/rules/mcp-et-comptes.md` |
+| 85-88 | Promesses publiques, droits des sources, STATENT | carte, « Limites propres » (panne de l'accueil, ventes, STATENT) ; la liste des outils anonymes se lit dans `README.md` et `src/mcp/oauth/verify.ts` ; la règle des FAQ FR/DE/EN va dans `.claude/rules/site-public.md` |
 | 90-96 | Environnement et tests isolés | carte : Node, Railway, clé publique, base fictive, tests pendant le build, CI ; la commande `db:migrate` se lit dans `README.md` |
 | 98-101 | Historique Git réécrit | carte, « Règles dures » ; le récit (cinq fichiers, ancien secret) reste en A:99 |
 

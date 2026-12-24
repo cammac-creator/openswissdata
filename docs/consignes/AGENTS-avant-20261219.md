@@ -96,6 +96,6 @@ Les cas « ça dépend » sont ceux de la ligne BOUTON. Hors de cette ligne, l'a
 - La CI exige des fichiers suivis inchangés après les tests. Les secrets et bases réels ne sont pas nécessaires au typage, aux tests ou au build.
 
 ## Historique Git réécrit — 29.09.2026
-- Sur décision de Claude-Alain, l'historique public a été réécrit (`git filter-repo`) pour retirer cinq fichiers de contacts de prospection (394 adresses) et l'ancien secret de webhook Stripe, déjà inutile. Le code courant est resté identique (même arbre). Toutes les révisions antérieures ont changé de numéro : main d2e43c7 est devenue e304381.
+- Sur décision de Claude-Alain, l'historique public a été réécrit (`git filter-repo`) pour retirer cinq fichiers de contacts de prospection (394 adresses) et l'ancien secret de webhook Stripe, déjà inutile. Le code courant est resté identique (même arbre). Toutes les révisions antérieures ont changé de numéro : l'ancienne main est devenue e304381.
 - **Ne jamais pousser une branche ou une copie de travail créée avant le 29.09.2026 14 h 40** : elle réintroduirait les contacts. Repartir de la nouvelle main (`git fetch origin` puis `git reset --hard origin/main` sur un dossier sans travail en cours, ou nouvelle copie). Les branches `codex/*` locales antérieures sont concernées.
 - GitHub sert encore un temps les anciennes révisions à qui connaît leur numéro ; seule son assistance peut purger ces vues. Ne citer aucun ancien numéro de ces révisions dans un fichier public.
